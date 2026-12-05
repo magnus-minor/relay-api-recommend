@@ -150,136 +150,137 @@ Folkbench 列表页的近 24 小时窗口会滚动。某个站点从「暂无成
 
 ## 四、中转站推荐列表与分站数据（来自 Folkbench）
 
-数据来源：[Folkbench 中转站列表](https://folkbench.com/stations?utm_source=github&utm_medium=readme&utm_campaign=relay-recommend)，抓取于 **2026-12-04 10:51（北京时间）**。页面当前列出 126 家：已入驻 62 家、仅收录 64 家。已入驻站给出近 24 小时可用率、首字延迟和倍率；仅收录站在表中标注「仅收录」，按页面说明只录入公开价格，不给出可用率和延迟。可用率与延迟为近 24 小时窗口，页面每 15 分钟更新，下表只是当天的快照，最新数据请点进各站详情页。排序遵循 Folkbench 站点规则，包含合作等级和运营加权。名单与顺序与列表页一致。
+数据来源：[Folkbench 中转站列表](https://folkbench.com/stations?utm_source=github&utm_medium=readme&utm_campaign=relay-recommend)，抓取于 **2026-12-05 10:45（北京时间）**。页面当前列出 127 家：已入驻 63 家、仅收录 64 家。已入驻站给出近 24 小时可用率、首字延迟和倍率；仅收录站在表中标注「仅收录」，按页面说明只录入公开价格，不给出可用率和延迟。可用率与延迟为近 24 小时窗口，页面每 15 分钟更新，下表只是当天的快照，最新数据请点进各站详情页。排序遵循 Folkbench 站点规则，包含合作等级和运营加权。名单与顺序与列表页一致。
 
 | # | 中转站 | 覆盖模型 | 近 24h 平均可用率 | 首字延迟中位数 | API 倍率 | 数据安全等级 |
 |---|---|---|---|---|---|---|
-| 1 | [Modelflare](https://folkbench.com/services/modelflare?utm_source=github&utm_medium=readme&utm_campaign=relay-recommend) | 43 | 97.9% | 1.32 s | 0.25× | 4 级 |
-| 2 | [CheapAI](https://folkbench.com/services/cheapai?utm_source=github&utm_medium=readme&utm_campaign=relay-recommend) | 49 | 95.5% | 5.87 s | 0.051× | 3 级 |
-| 3 | [Zashmodel](https://folkbench.com/services/zashmodel?utm_source=github&utm_medium=readme&utm_campaign=relay-recommend) | 36 | 89.0% | 12.30 s | 0.045× | 3 级 |
-| 4 | [智流 FluxLane](https://folkbench.com/services/fluxlane?utm_source=github&utm_medium=readme&utm_campaign=relay-recommend) | 46 | 97.0% | 4.45 s | 0.12× | 2 级 |
-| 5 | [Cloudbridge](https://folkbench.com/services/cloudbridge?utm_source=github&utm_medium=readme&utm_campaign=relay-recommend) | 11 | 100.0% | 2.90 s | 0.23× | 0 级 |
-| 6 | [Fantasy](https://folkbench.com/services/fantasy?utm_source=github&utm_medium=readme&utm_campaign=relay-recommend) | 5 | 100.0% | 4.51 s | 0.28× | 0 级 |
-| 7 | [FuelApi](https://folkbench.com/services/fuelapi?utm_source=github&utm_medium=readme&utm_campaign=relay-recommend) | 14 | 100.0% | 4.36 s | 0.13× | 0 级 |
-| 8 | [哈吉米 API](https://folkbench.com/services/hajimi?utm_source=github&utm_medium=readme&utm_campaign=relay-recommend) | 31 | 100.0% | 6.65 s | 0.10× | 0 级 |
-| 9 | [sky小站](https://folkbench.com/services/sky?utm_source=github&utm_medium=readme&utm_campaign=relay-recommend) | 4 | 100.0% | 1.86 s | 0.010× | 0 级 |
-| 10 | [序点算力](https://folkbench.com/services/xudiansuanli?utm_source=github&utm_medium=readme&utm_campaign=relay-recommend) | 27 | 100.0% | 3.69 s | 0.045× | 0 级 |
-| 11 | [破晓](https://folkbench.com/services/poxiao?utm_source=github&utm_medium=readme&utm_campaign=relay-recommend) | 27 | 99.3% | 10.32 s | 0.034× | 0 级 |
-| 12 | [aicode](https://folkbench.com/services/aicode?utm_source=github&utm_medium=readme&utm_campaign=relay-recommend) | 2 | 99.0% | 5.88 s | 0.052× | 0 级 |
-| 13 | [CheapRouter](https://folkbench.com/services/cheaprouter?utm_source=github&utm_medium=readme&utm_campaign=relay-recommend) | 29 | 99.0% | 9.72 s | 0.074× | 0 级 |
-| 14 | [API 快连](https://folkbench.com/services/apikl-ai?utm_source=github&utm_medium=readme&utm_campaign=relay-recommend) | 47 | 98.6% | 2.40 s | 0.15× | 0 级 |
-| 15 | [Grooroute](https://folkbench.com/services/grooroute?utm_source=github&utm_medium=readme&utm_campaign=relay-recommend) | 18 | 97.9% | 4.91 s | 0.30× | 0 级 |
-| 16 | [WoofAPI](https://folkbench.com/services/woof-api?utm_source=github&utm_medium=readme&utm_campaign=relay-recommend) | 34 | 97.9% | 7.74 s | 0.069× | 0 级 |
-| 17 | [ZNB.ai](https://folkbench.com/services/znb-ai?utm_source=github&utm_medium=readme&utm_campaign=relay-recommend) | 27 | 97.9% | 3.49 s | 0.067× | 0 级 |
-| 18 | [Sidrune AI](https://folkbench.com/services/sidrune-ai?utm_source=github&utm_medium=readme&utm_campaign=relay-recommend) | 49 | 97.9% | 2.43 s | 0.18× | 0 级 |
-| 19 | [MiloRouter](https://folkbench.com/services/milorouter?utm_source=github&utm_medium=readme&utm_campaign=relay-recommend) | 19 | 97.2% | 21.06 s | 0.050× | 0 级 |
-| 20 | [Tokex](https://folkbench.com/services/tokex?utm_source=github&utm_medium=readme&utm_campaign=relay-recommend) | 9 | 96.4% | 3.25 s | 0.28× | 0 级 |
-| 21 | [无限星河AI（Infistar）](https://folkbench.com/services/infistar?utm_source=github&utm_medium=readme&utm_campaign=relay-recommend) | 61 | 95.7% | 3.45 s | 0.45× | 0 级 |
-| 22 | [Apiporter](https://folkbench.com/services/apiporter?utm_source=github&utm_medium=readme&utm_campaign=relay-recommend) | 10 | 93.8% | 7.20 s | 0.25× | 0 级 |
-| 23 | [IKunCode](https://folkbench.com/services/ikuncode?utm_source=github&utm_medium=readme&utm_campaign=relay-recommend) | 36 | 91.7% | 20.34 s | 0.15× | 0 级 |
-| 24 | [Helstare](https://folkbench.com/services/helstare?utm_source=github&utm_medium=readme&utm_campaign=relay-recommend) | 43 | 81.3% | 6.32 s | 0.91× | 0 级 |
-| 25 | [A6api](https://folkbench.com/services/a6api?utm_source=github&utm_medium=readme&utm_campaign=relay-recommend) | 72 | 79.2% | 16.06 s | 0.089× | 0 级 |
-| 26 | [飞梁API](https://folkbench.com/services/tokenlynk?utm_source=github&utm_medium=readme&utm_campaign=relay-recommend) | 36 | 20.8% | 2.54 s | 0.058× | 0 级 |
-| 27 | [open7x](https://folkbench.com/services/open7x?utm_source=github&utm_medium=readme&utm_campaign=relay-recommend) | 4 | 0.0% | — | 0.30× | 0 级 |
-| 28 | [久连 9Link](https://folkbench.com/services/9link?utm_source=github&utm_medium=readme&utm_campaign=relay-recommend) | 6 | — | — | 0.089× | 0 级 |
-| 29 | [aicentos](https://folkbench.com/services/aicentos?utm_source=github&utm_medium=readme&utm_campaign=relay-recommend) | 42 | — | — | 0.15× | 0 级 |
-| 30 | [AIGROW](https://folkbench.com/services/aigrow?utm_source=github&utm_medium=readme&utm_campaign=relay-recommend) | 4 | — | — | — | 0 级 |
-| 31 | [api.foo](https://folkbench.com/services/api-foo?utm_source=github&utm_medium=readme&utm_campaign=relay-recommend) | 38 | — | — | 0.12× | 0 级 |
-| 32 | [超稳API / Stable API](https://folkbench.com/services/apiniuma?utm_source=github&utm_medium=readme&utm_campaign=relay-recommend) | 62 | — | — | 0.17× | 0 级 |
-| 33 | [aruhub API](https://folkbench.com/services/aruhub?utm_source=github&utm_medium=readme&utm_campaign=relay-recommend) | 36 | — | — | 0.16× | 0 级 |
-| 34 | [Buytoken](https://folkbench.com/services/buytoken?utm_source=github&utm_medium=readme&utm_campaign=relay-recommend) | 25 | — | — | 0.13× | 0 级 |
-| 35 | [CDNAI](https://folkbench.com/services/cdnai?utm_source=github&utm_medium=readme&utm_campaign=relay-recommend) | 53 | — | — | 0.71× | 0 级 |
-| 36 | [传奇AI工厂](https://folkbench.com/services/chuanqi?utm_source=github&utm_medium=readme&utm_campaign=relay-recommend) | 25 | — | — | 0.037× | 0 级 |
-| 37 | [COFFEE API](https://folkbench.com/services/coffee-api?utm_source=github&utm_medium=readme&utm_campaign=relay-recommend) | 19 | — | — | 0.18× | 0 级 |
-| 38 | [DaiApi（D-AI）](https://folkbench.com/services/daiapi?utm_source=github&utm_medium=readme&utm_campaign=relay-recommend) | 19 | — | — | 0.47× | 0 级 |
-| 39 | [DeepSider API](https://folkbench.com/services/deepsiderapi?utm_source=github&utm_medium=readme&utm_campaign=relay-recommend) | 49 | — | — | 0.49× | 0 级 |
-| 40 | [FlyRouter](https://folkbench.com/services/flyrouter?utm_source=github&utm_medium=readme&utm_campaign=relay-recommend) | 32 | — | — | 0.30× | 0 级 |
-| 41 | [Get-E API](https://folkbench.com/services/get-e-api?utm_source=github&utm_medium=readme&utm_campaign=relay-recommend) | 4 | — | — | 0.067× | 0 级 |
-| 42 | [GetVibe](https://folkbench.com/services/getvibe?utm_source=github&utm_medium=readme&utm_campaign=relay-recommend) | 35 | — | — | 0.17× | 0 级 |
-| 43 | [GQuick AI](https://folkbench.com/services/gquick-ai?utm_source=github&utm_medium=readme&utm_campaign=relay-recommend) | 11 | — | — | 0.11× | 0 级 |
-| 44 | [HardysAPI](https://folkbench.com/services/hardysapi?utm_source=github&utm_medium=readme&utm_campaign=relay-recommend) | 72 | — | — | 0.25× | 0 级 |
-| 45 | [无限API](https://folkbench.com/services/infai?utm_source=github&utm_medium=readme&utm_campaign=relay-recommend) | 53 | — | — | 0.79× | 0 级 |
-| 46 | [金石API](https://folkbench.com/services/jinshi?utm_source=github&utm_medium=readme&utm_campaign=relay-recommend) | 30 | — | — | 0.15× | 0 级 |
-| 47 | [LinkAGI](https://folkbench.com/services/linkagi?utm_source=github&utm_medium=readme&utm_campaign=relay-recommend) | 23 | — | — | 0.20× | 0 级 |
-| 48 | [LinsuAI](https://folkbench.com/services/linsuai?utm_source=github&utm_medium=readme&utm_campaign=relay-recommend) | 35 | — | — | 0.15× | 0 级 |
-| 49 | [简渡API](https://folkbench.com/services/merchant-cd814303-0b7?utm_source=github&utm_medium=readme&utm_campaign=relay-recommend) | — | — | — | — | 0 级 |
-| 50 | [ModelPod](https://folkbench.com/services/modelpod?utm_source=github&utm_medium=readme&utm_campaign=relay-recommend) | 25 | — | — | 0.15× | 0 级 |
-| 51 | [钠 API](https://folkbench.com/services/naapi?utm_source=github&utm_medium=readme&utm_campaign=relay-recommend) | 36 | — | — | 17.14× | 0 级 |
-| 52 | [NexoToken](https://folkbench.com/services/nexotoken?utm_source=github&utm_medium=readme&utm_campaign=relay-recommend) | 42 | — | — | 0.16× | 0 级 |
-| 53 | [千流 API](https://folkbench.com/services/plusapi?utm_source=github&utm_medium=readme&utm_campaign=relay-recommend) | 7 | — | — | 0.39× | 0 级 |
-| 54 | [兽浮云中转站](https://folkbench.com/services/shoufuyun?utm_source=github&utm_medium=readme&utm_campaign=relay-recommend) | 2 | — | — | — | 0 级 |
-| 55 | [SU8 Codes](https://folkbench.com/services/su8-codes?utm_source=github&utm_medium=readme&utm_campaign=relay-recommend) | — | — | — | — | 0 级 |
-| 56 | [TokenMilo](https://folkbench.com/services/tokenmilo?utm_source=github&utm_medium=readme&utm_campaign=relay-recommend) | 15 | — | — | 0.21× | 0 级 |
-| 57 | [万钥 Wanyra API](https://folkbench.com/services/wanyra?utm_source=github&utm_medium=readme&utm_campaign=relay-recommend) | 8 | — | — | 0.62× | 0 级 |
-| 58 | [悟空API](https://folkbench.com/services/wukong?utm_source=github&utm_medium=readme&utm_campaign=relay-recommend) | 36 | — | — | 0.11× | 0 级 |
-| 59 | [XINGYI API](https://folkbench.com/services/xingyi-api?utm_source=github&utm_medium=readme&utm_campaign=relay-recommend) | — | — | — | — | 0 级 |
-| 60 | [xxapi](https://folkbench.com/services/xxapi?utm_source=github&utm_medium=readme&utm_campaign=relay-recommend) | 17 | — | — | 0.24× | 0 级 |
-| 61 | [yukinahub](https://folkbench.com/services/yukinahub?utm_source=github&utm_medium=readme&utm_campaign=relay-recommend) | 34 | — | — | 0.038× | 0 级 |
-| 62 | [云兔 (YuntuToken)](https://folkbench.com/services/yuntuflow?utm_source=github&utm_medium=readme&utm_campaign=relay-recommend) | 13 | — | — | 0.15× | 0 级 |
-| 63 | [147AI](https://folkbench.com/services/147ai-com?utm_source=github&utm_medium=readme&utm_campaign=relay-recommend) | 仅收录 | — | — | — | — |
-| 64 | [4SAPI](https://folkbench.com/services/4sapi-com?utm_source=github&utm_medium=readme&utm_campaign=relay-recommend) | 仅收录 | — | — | — | — |
-| 65 | [GGAPI](https://folkbench.com/services/521cgg-com?utm_source=github&utm_medium=readme&utm_campaign=relay-recommend) | 仅收录 | — | — | — | — |
-| 66 | [元初AI](https://folkbench.com/services/ai-yuanc-icu?utm_source=github&utm_medium=readme&utm_campaign=relay-recommend) | 仅收录 | — | — | — | — |
-| 67 | [iKunAPI](https://folkbench.com/services/aikun-uk?utm_source=github&utm_medium=readme&utm_campaign=relay-recommend) | 仅收录 | — | — | — | — |
-| 68 | [Moniker](https://folkbench.com/services/aimoniker-top?utm_source=github&utm_medium=readme&utm_campaign=relay-recommend) | 仅收录 | — | — | — | — |
-| 69 | [智惠API](https://folkbench.com/services/api2cn-com?utm_source=github&utm_medium=readme&utm_campaign=relay-recommend) | 仅收录 | — | — | — | — |
-| 70 | [Nexora](https://folkbench.com/services/asia-6901-top?utm_source=github&utm_medium=readme&utm_campaign=relay-recommend) | 仅收录 | — | — | — | — |
-| 71 | [北洛API](https://folkbench.com/services/beiluoxi-xyz?utm_source=github&utm_medium=readme&utm_campaign=relay-recommend) | 仅收录 | — | — | — | — |
-| 72 | [ccgo](https://folkbench.com/services/ccgoai-club?utm_source=github&utm_medium=readme&utm_campaign=relay-recommend) | 仅收录 | — | — | — | — |
-| 73 | [词易](https://folkbench.com/services/chiyicn-com?utm_source=github&utm_medium=readme&utm_campaign=relay-recommend) | 仅收录 | — | — | — | — |
-| 74 | [CodeKey](https://folkbench.com/services/codekey-ai?utm_source=github&utm_medium=readme&utm_campaign=relay-recommend) | 仅收录 | — | — | — | — |
-| 75 | [柯南api](https://folkbench.com/services/conanrelay-com?utm_source=github&utm_medium=readme&utm_campaign=relay-recommend) | 仅收录 | — | — | — | — |
-| 76 | [CrazyRouter](https://folkbench.com/services/crazyrouter-com?utm_source=github&utm_medium=readme&utm_campaign=relay-recommend) | 仅收录 | — | — | — | — |
-| 77 | [DragToken](https://folkbench.com/services/dragtokens-com?utm_source=github&utm_medium=readme&utm_campaign=relay-recommend) | 仅收录 | — | — | — | — |
-| 78 | [GGUUAI](https://folkbench.com/services/gguuai-com?utm_source=github&utm_medium=readme&utm_campaign=relay-recommend) | 仅收录 | — | — | — | — |
-| 79 | [天才程序员](https://folkbench.com/services/gptapis-xyz?utm_source=github&utm_medium=readme&utm_campaign=relay-recommend) | 仅收录 | — | — | — | — |
-| 80 | [河图](https://folkbench.com/services/hetune-top?utm_source=github&utm_medium=readme&utm_campaign=relay-recommend) | 仅收录 | — | — | — | — |
-| 81 | [HHAPI](https://folkbench.com/services/hhapi-xyz?utm_source=github&utm_medium=readme&utm_campaign=relay-recommend) | 仅收录 | — | — | — | — |
-| 82 | [银河算力实验室](https://folkbench.com/services/inai-top?utm_source=github&utm_medium=readme&utm_campaign=relay-recommend) | 仅收录 | — | — | — | — |
-| 83 | [吉吉不降智AI](https://folkbench.com/services/jiji-cc?utm_source=github&utm_medium=readme&utm_campaign=relay-recommend) | 仅收录 | — | — | — | — |
-| 84 | [JiuJiu API](https://folkbench.com/services/jiujiuapi-com?utm_source=github&utm_medium=readme&utm_campaign=relay-recommend) | 仅收录 | — | — | — | — |
-| 85 | [老张API](https://folkbench.com/services/laozhang-ai?utm_source=github&utm_medium=readme&utm_campaign=relay-recommend) | 仅收录 | — | — | — | — |
-| 86 | [灵算](https://folkbench.com/services/lingsuan-si?utm_source=github&utm_medium=readme&utm_campaign=relay-recommend) | 仅收录 | — | — | — | — |
-| 87 | [灵途](https://folkbench.com/services/lingtuapi-net?utm_source=github&utm_medium=readme&utm_campaign=relay-recommend) | 仅收录 | — | — | — | — |
-| 88 | [灵珑AI](https://folkbench.com/services/linlongs-com?utm_source=github&utm_medium=readme&utm_campaign=relay-recommend) | 仅收录 | — | — | — | — |
-| 89 | [Logits Token](https://folkbench.com/services/logitstoken-com?utm_source=github&utm_medium=readme&utm_campaign=relay-recommend) | 仅收录 | — | — | — | — |
-| 90 | [Mirgo](https://folkbench.com/services/mirgo-top?utm_source=github&utm_medium=readme&utm_campaign=relay-recommend) | 仅收录 | — | — | — | — |
-| 91 | [ModCon](https://folkbench.com/services/modcon-top?utm_source=github&utm_medium=readme&utm_campaign=relay-recommend) | 仅收录 | — | — | — | — |
-| 92 | [Moe Api](https://folkbench.com/services/moeapi-cloud?utm_source=github&utm_medium=readme&utm_campaign=relay-recommend) | 仅收录 | — | — | — | — |
-| 93 | [MuMuMix](https://folkbench.com/services/mumumix-com?utm_source=github&utm_medium=readme&utm_campaign=relay-recommend) | 仅收录 | — | — | — | — |
-| 94 | [迈威AI](https://folkbench.com/services/mxwell-ai?utm_source=github&utm_medium=readme&utm_campaign=relay-recommend) | 仅收录 | — | — | — | — |
-| 95 | [MX-AI](https://folkbench.com/services/mxzzz-xyz?utm_source=github&utm_medium=readme&utm_campaign=relay-recommend) | 仅收录 | — | — | — | — |
-| 96 | [猫云API](https://folkbench.com/services/nekocloud-vip?utm_source=github&utm_medium=readme&utm_campaign=relay-recommend) | 仅收录 | — | — | — | — |
-| 97 | [探索AI](https://folkbench.com/services/nexfaro-com?utm_source=github&utm_medium=readme&utm_campaign=relay-recommend) | 仅收录 | — | — | — | — |
-| 98 | [niccom](https://folkbench.com/services/niccom-com-cn?utm_source=github&utm_medium=readme&utm_campaign=relay-recommend) | 仅收录 | — | — | — | — |
-| 99 | [noonoo](https://folkbench.com/services/noonoo-ai?utm_source=github&utm_medium=readme&utm_campaign=relay-recommend) | 仅收录 | — | — | — | — |
-| 100 | [onepay](https://folkbench.com/services/onepayapi-net?utm_source=github&utm_medium=readme&utm_campaign=relay-recommend) | 仅收录 | — | — | — | — |
-| 101 | [橙子AI](https://folkbench.com/services/orange30-top?utm_source=github&utm_medium=readme&utm_campaign=relay-recommend) | 仅收录 | — | — | — | — |
-| 102 | [PackyCode](https://folkbench.com/services/packyapi-ai?utm_source=github&utm_medium=readme&utm_campaign=relay-recommend) | 仅收录 | — | — | — | — |
-| 103 | [relaycore](https://folkbench.com/services/relaycore-cn?utm_source=github&utm_medium=readme&utm_campaign=relay-recommend) | 仅收录 | — | — | — | — |
-| 104 | [SevnX](https://folkbench.com/services/sevnx-lol?utm_source=github&utm_medium=readme&utm_campaign=relay-recommend) | 仅收录 | — | — | — | — |
-| 105 | [SpiderMan-API](https://folkbench.com/services/spiderman-api-com?utm_source=github&utm_medium=readme&utm_campaign=relay-recommend) | 仅收录 | — | — | — | — |
-| 106 | [StarAiLink](https://folkbench.com/services/starlinkaisite-com?utm_source=github&utm_medium=readme&utm_campaign=relay-recommend) | 仅收录 | — | — | — | — |
-| 107 | [速蹬](https://folkbench.com/services/sudeng-cc?utm_source=github&utm_medium=readme&utm_campaign=relay-recommend) | 仅收录 | — | — | — | — |
-| 108 | [sudocode.us](https://folkbench.com/services/sudocode-us?utm_source=github&utm_medium=readme&utm_campaign=relay-recommend) | 仅收录 | — | — | — | — |
-| 109 | [SvenX](https://folkbench.com/services/svenx-top?utm_source=github&utm_medium=readme&utm_campaign=relay-recommend) | 仅收录 | — | — | — | — |
-| 110 | [syhoho API](https://folkbench.com/services/syhoho-com?utm_source=github&utm_medium=readme&utm_campaign=relay-recommend) | 仅收录 | — | — | — | — |
-| 111 | [Token 88](https://folkbench.com/services/t8api-com?utm_source=github&utm_medium=readme&utm_campaign=relay-recommend) | 仅收录 | — | — | — | — |
-| 112 | [tongbatokens](https://folkbench.com/services/tbtk-asia?utm_source=github&utm_medium=readme&utm_campaign=relay-recommend) | 仅收录 | — | — | — | — |
-| 113 | [TokenForAgent](https://folkbench.com/services/tkfora-cn?utm_source=github&utm_medium=readme&utm_campaign=relay-recommend) | 仅收录 | — | — | — | — |
-| 114 | [词元玩家](https://folkbench.com/services/tokenplayer-cn?utm_source=github&utm_medium=readme&utm_campaign=relay-recommend) | 仅收录 | — | — | — | — |
-| 115 | [Toknex](https://folkbench.com/services/toknex-me?utm_source=github&utm_medium=readme&utm_campaign=relay-recommend) | 仅收录 | — | — | — | — |
-| 116 | [ToolCode](https://folkbench.com/services/toolcode-cc?utm_source=github&utm_medium=readme&utm_campaign=relay-recommend) | 仅收录 | — | — | — | — |
-| 117 | [天枢云阙中转站](https://folkbench.com/services/tsyqapi-top?utm_source=github&utm_medium=readme&utm_campaign=relay-recommend) | 仅收录 | — | — | — | — |
-| 118 | [UUAPI](https://folkbench.com/services/uuapi-net?utm_source=github&utm_medium=readme&utm_campaign=relay-recommend) | 仅收录 | — | — | — | — |
-| 119 | [V3 API](https://folkbench.com/services/v3-cm?utm_source=github&utm_medium=readme&utm_campaign=relay-recommend) | 仅收录 | — | — | — | — |
-| 120 | [VelaMost](https://folkbench.com/services/velamost-com?utm_source=github&utm_medium=readme&utm_campaign=relay-recommend) | 仅收录 | — | — | — | — |
-| 121 | [悟空API](https://folkbench.com/services/wkapi-pro?utm_source=github&utm_medium=readme&utm_campaign=relay-recommend) | 仅收录 | — | — | — | — |
-| 122 | [xcode.best](https://folkbench.com/services/xcode-best?utm_source=github&utm_medium=readme&utm_campaign=relay-recommend) | 仅收录 | — | — | — | — |
-| 123 | [远桥云 API](https://folkbench.com/services/yuanqiaoyun-com?utm_source=github&utm_medium=readme&utm_campaign=relay-recommend) | 仅收录 | — | — | — | — |
-| 124 | [云梦](https://folkbench.com/services/yunmeng-sale?utm_source=github&utm_medium=readme&utm_campaign=relay-recommend) | 仅收录 | — | — | — | — |
-| 125 | [云雾API](https://folkbench.com/services/yunwu-ai?utm_source=github&utm_medium=readme&utm_campaign=relay-recommend) | 仅收录 | — | — | — | — |
-| 126 | [云舟AI](https://folkbench.com/services/yunzhouapi-com?utm_source=github&utm_medium=readme&utm_campaign=relay-recommend) | 仅收录 | — | — | — | — |
+| 1 | [Modelflare](https://folkbench.com/services/modelflare?utm_source=github&utm_medium=readme&utm_campaign=relay-recommend) | 44 | 98.1% | 1.31 s | 0.25× | 4 级 |
+| 2 | [CheapAI](https://folkbench.com/services/cheapai?utm_source=github&utm_medium=readme&utm_campaign=relay-recommend) | 50 | 95.8% | 6.15 s | 0.066× | 3 级 |
+| 3 | [Zashmodel](https://folkbench.com/services/zashmodel?utm_source=github&utm_medium=readme&utm_campaign=relay-recommend) | 36 | 79.9% | 11.64 s | 0.045× | 3 级 |
+| 4 | [智流 FluxLane](https://folkbench.com/services/fluxlane?utm_source=github&utm_medium=readme&utm_campaign=relay-recommend) | 47 | 96.7% | 5.38 s | 0.12× | 2 级 |
+| 5 | [aicode](https://folkbench.com/services/aicode?utm_source=github&utm_medium=readme&utm_campaign=relay-recommend) | 2 | 100.0% | 3.56 s | 0.052× | 0 级 |
+| 6 | [FuelApi](https://folkbench.com/services/fuelapi?utm_source=github&utm_medium=readme&utm_campaign=relay-recommend) | 14 | 100.0% | 2.21 s | 0.13× | 0 级 |
+| 7 | [Grooroute](https://folkbench.com/services/grooroute?utm_source=github&utm_medium=readme&utm_campaign=relay-recommend) | 18 | 100.0% | 3.90 s | 0.30× | 0 级 |
+| 8 | [哈吉米 API](https://folkbench.com/services/hajimi?utm_source=github&utm_medium=readme&utm_campaign=relay-recommend) | 32 | 100.0% | 5.53 s | 0.10× | 0 级 |
+| 9 | [Tokex](https://folkbench.com/services/tokex?utm_source=github&utm_medium=readme&utm_campaign=relay-recommend) | 9 | 100.0% | 3.77 s | — | 0 级 |
+| 10 | [ZNB.ai](https://folkbench.com/services/znb-ai?utm_source=github&utm_medium=readme&utm_campaign=relay-recommend) | 28 | 100.0% | 2.17 s | 0.074× | 0 级 |
+| 11 | [Sidrune AI](https://folkbench.com/services/sidrune-ai?utm_source=github&utm_medium=readme&utm_campaign=relay-recommend) | 49 | 99.6% | 1.88 s | 0.18× | 0 级 |
+| 12 | [WoofAPI](https://folkbench.com/services/woof-api?utm_source=github&utm_medium=readme&utm_campaign=relay-recommend) | 38 | 98.9% | 4.07 s | 0.067× | 0 级 |
+| 13 | [API 快连](https://folkbench.com/services/apikl-ai?utm_source=github&utm_medium=readme&utm_campaign=relay-recommend) | 47 | 98.6% | 1.99 s | 0.15× | 0 级 |
+| 14 | [破晓](https://folkbench.com/services/poxiao?utm_source=github&utm_medium=readme&utm_campaign=relay-recommend) | 27 | 98.3% | 7.94 s | 0.034× | 0 级 |
+| 15 | [Apiporter](https://folkbench.com/services/apiporter?utm_source=github&utm_medium=readme&utm_campaign=relay-recommend) | 10 | 97.9% | 2.46 s | 0.25× | 0 级 |
+| 16 | [Fantasy](https://folkbench.com/services/fantasy?utm_source=github&utm_medium=readme&utm_campaign=relay-recommend) | 8 | 97.9% | 4.38 s | 0.29× | 0 级 |
+| 17 | [Helstare](https://folkbench.com/services/helstare?utm_source=github&utm_medium=readme&utm_campaign=relay-recommend) | 43 | 97.9% | 8.15 s | 0.88× | 0 级 |
+| 18 | [A6api](https://folkbench.com/services/a6api?utm_source=github&utm_medium=readme&utm_campaign=relay-recommend) | 72 | 95.8% | 4.60 s | 0.099× | 0 级 |
+| 19 | [CheapRouter](https://folkbench.com/services/cheaprouter?utm_source=github&utm_medium=readme&utm_campaign=relay-recommend) | 29 | 95.2% | 9.55 s | 0.078× | 0 级 |
+| 20 | [MiloRouter](https://folkbench.com/services/milorouter?utm_source=github&utm_medium=readme&utm_campaign=relay-recommend) | 19 | 93.8% | 15.62 s | 0.050× | 0 级 |
+| 21 | [sky小站](https://folkbench.com/services/sky?utm_source=github&utm_medium=readme&utm_campaign=relay-recommend) | 4 | 93.8% | 2.23 s | 0.010× | 0 级 |
+| 22 | [序点算力](https://folkbench.com/services/xudiansuanli?utm_source=github&utm_medium=readme&utm_campaign=relay-recommend) | 28 | 93.8% | 3.53 s | 0.045× | 0 级 |
+| 23 | [IKunCode](https://folkbench.com/services/ikuncode?utm_source=github&utm_medium=readme&utm_campaign=relay-recommend) | 36 | 93.6% | 11.35 s | 0.15× | 0 级 |
+| 24 | [无限星河AI（Infistar）](https://folkbench.com/services/infistar?utm_source=github&utm_medium=readme&utm_campaign=relay-recommend) | 62 | 89.6% | 4.57 s | 0.45× | 0 级 |
+| 25 | [灵渠AI网关](https://folkbench.com/services/lingqu?utm_source=github&utm_medium=readme&utm_campaign=relay-recommend) | 26 | 84.6% | 1.39 s | 0.20× | 0 级 |
+| 26 | [Cloudbridge](https://folkbench.com/services/cloudbridge?utm_source=github&utm_medium=readme&utm_campaign=relay-recommend) | 11 | 39.6% | 3.23 s | 0.23× | 0 级 |
+| 27 | [open7x](https://folkbench.com/services/open7x?utm_source=github&utm_medium=readme&utm_campaign=relay-recommend) | 4 | 4.2% | 1.38 s | 0.30× | 0 级 |
+| 28 | [飞梁API](https://folkbench.com/services/tokenlynk?utm_source=github&utm_medium=readme&utm_campaign=relay-recommend) | 36 | 0.0% | — | 0.058× | 0 级 |
+| 29 | [久连 9Link](https://folkbench.com/services/9link?utm_source=github&utm_medium=readme&utm_campaign=relay-recommend) | 6 | — | — | 0.089× | 0 级 |
+| 30 | [aicentos](https://folkbench.com/services/aicentos?utm_source=github&utm_medium=readme&utm_campaign=relay-recommend) | 41 | — | — | 0.13× | 0 级 |
+| 31 | [AIGROW](https://folkbench.com/services/aigrow?utm_source=github&utm_medium=readme&utm_campaign=relay-recommend) | 3 | — | — | 0.50× | 0 级 |
+| 32 | [api.foo](https://folkbench.com/services/api-foo?utm_source=github&utm_medium=readme&utm_campaign=relay-recommend) | 38 | — | — | 0.12× | 0 级 |
+| 33 | [超稳API / Stable API](https://folkbench.com/services/apiniuma?utm_source=github&utm_medium=readme&utm_campaign=relay-recommend) | 63 | — | — | 0.18× | 0 级 |
+| 34 | [aruhub API](https://folkbench.com/services/aruhub?utm_source=github&utm_medium=readme&utm_campaign=relay-recommend) | 38 | — | — | 0.19× | 0 级 |
+| 35 | [Buytoken](https://folkbench.com/services/buytoken?utm_source=github&utm_medium=readme&utm_campaign=relay-recommend) | 25 | — | — | 0.14× | 0 级 |
+| 36 | [CDNAI](https://folkbench.com/services/cdnai?utm_source=github&utm_medium=readme&utm_campaign=relay-recommend) | 54 | — | — | 0.71× | 0 级 |
+| 37 | [传奇AI工厂](https://folkbench.com/services/chuanqi?utm_source=github&utm_medium=readme&utm_campaign=relay-recommend) | 23 | — | — | 0.037× | 0 级 |
+| 38 | [COFFEE API](https://folkbench.com/services/coffee-api?utm_source=github&utm_medium=readme&utm_campaign=relay-recommend) | 17 | — | — | 0.18× | 0 级 |
+| 39 | [DaiApi（D-AI）](https://folkbench.com/services/daiapi?utm_source=github&utm_medium=readme&utm_campaign=relay-recommend) | 31 | — | — | 2.39× | 0 级 |
+| 40 | [DeepSider API](https://folkbench.com/services/deepsiderapi?utm_source=github&utm_medium=readme&utm_campaign=relay-recommend) | 50 | — | — | 0.49× | 0 级 |
+| 41 | [FlyRouter](https://folkbench.com/services/flyrouter?utm_source=github&utm_medium=readme&utm_campaign=relay-recommend) | 33 | — | — | 0.26× | 0 级 |
+| 42 | [Get-E API](https://folkbench.com/services/get-e-api?utm_source=github&utm_medium=readme&utm_campaign=relay-recommend) | 4 | — | — | 0.067× | 0 级 |
+| 43 | [GetVibe](https://folkbench.com/services/getvibe?utm_source=github&utm_medium=readme&utm_campaign=relay-recommend) | 34 | — | — | 0.26× | 0 级 |
+| 44 | [GQuick AI](https://folkbench.com/services/gquick-ai?utm_source=github&utm_medium=readme&utm_campaign=relay-recommend) | 11 | — | — | 0.11× | 0 级 |
+| 45 | [HardysAPI](https://folkbench.com/services/hardysapi?utm_source=github&utm_medium=readme&utm_campaign=relay-recommend) | 72 | — | — | 0.24× | 0 级 |
+| 46 | [无限API](https://folkbench.com/services/infai?utm_source=github&utm_medium=readme&utm_campaign=relay-recommend) | 54 | — | — | 0.79× | 0 级 |
+| 47 | [金石API](https://folkbench.com/services/jinshi?utm_source=github&utm_medium=readme&utm_campaign=relay-recommend) | 30 | — | — | 0.15× | 0 级 |
+| 48 | [LinkAGI](https://folkbench.com/services/linkagi?utm_source=github&utm_medium=readme&utm_campaign=relay-recommend) | 23 | — | — | 0.20× | 0 级 |
+| 49 | [LinsuAI](https://folkbench.com/services/linsuai?utm_source=github&utm_medium=readme&utm_campaign=relay-recommend) | 35 | — | — | 0.15× | 0 级 |
+| 50 | [简渡API](https://folkbench.com/services/merchant-cd814303-0b7?utm_source=github&utm_medium=readme&utm_campaign=relay-recommend) | — | — | — | — | 0 级 |
+| 51 | [ModelPod](https://folkbench.com/services/modelpod?utm_source=github&utm_medium=readme&utm_campaign=relay-recommend) | 27 | — | — | 0.26× | 0 级 |
+| 52 | [钠 API](https://folkbench.com/services/naapi?utm_source=github&utm_medium=readme&utm_campaign=relay-recommend) | 35 | — | — | 16.02× | 0 级 |
+| 53 | [NexoToken](https://folkbench.com/services/nexotoken?utm_source=github&utm_medium=readme&utm_campaign=relay-recommend) | 43 | — | — | 0.21× | 0 级 |
+| 54 | [千流 API](https://folkbench.com/services/plusapi?utm_source=github&utm_medium=readme&utm_campaign=relay-recommend) | 6 | — | — | 0.39× | 0 级 |
+| 55 | [兽浮云中转站](https://folkbench.com/services/shoufuyun?utm_source=github&utm_medium=readme&utm_campaign=relay-recommend) | 2 | — | — | — | 0 级 |
+| 56 | [SU8 Codes](https://folkbench.com/services/su8-codes?utm_source=github&utm_medium=readme&utm_campaign=relay-recommend) | — | — | — | — | 0 级 |
+| 57 | [TokenMilo](https://folkbench.com/services/tokenmilo?utm_source=github&utm_medium=readme&utm_campaign=relay-recommend) | 15 | — | — | 0.22× | 0 级 |
+| 58 | [万钥 Wanyra API](https://folkbench.com/services/wanyra?utm_source=github&utm_medium=readme&utm_campaign=relay-recommend) | 8 | — | — | 0.44× | 0 级 |
+| 59 | [悟空API](https://folkbench.com/services/wukong?utm_source=github&utm_medium=readme&utm_campaign=relay-recommend) | 36 | — | — | 0.11× | 0 级 |
+| 60 | [XINGYI API](https://folkbench.com/services/xingyi-api?utm_source=github&utm_medium=readme&utm_campaign=relay-recommend) | — | — | — | — | 0 级 |
+| 61 | [xxapi](https://folkbench.com/services/xxapi?utm_source=github&utm_medium=readme&utm_campaign=relay-recommend) | 17 | — | — | 0.24× | 0 级 |
+| 62 | [yukinahub](https://folkbench.com/services/yukinahub?utm_source=github&utm_medium=readme&utm_campaign=relay-recommend) | 34 | — | — | 0.038× | 0 级 |
+| 63 | [云兔 (YuntuToken)](https://folkbench.com/services/yuntuflow?utm_source=github&utm_medium=readme&utm_campaign=relay-recommend) | 13 | — | — | 0.15× | 0 级 |
+| 64 | [147AI](https://folkbench.com/services/147ai-com?utm_source=github&utm_medium=readme&utm_campaign=relay-recommend) | 仅收录 | — | — | — | — |
+| 65 | [4SAPI](https://folkbench.com/services/4sapi-com?utm_source=github&utm_medium=readme&utm_campaign=relay-recommend) | 仅收录 | — | — | — | — |
+| 66 | [GGAPI](https://folkbench.com/services/521cgg-com?utm_source=github&utm_medium=readme&utm_campaign=relay-recommend) | 仅收录 | — | — | — | — |
+| 67 | [元初AI](https://folkbench.com/services/ai-yuanc-icu?utm_source=github&utm_medium=readme&utm_campaign=relay-recommend) | 仅收录 | — | — | — | — |
+| 68 | [iKunAPI](https://folkbench.com/services/aikun-uk?utm_source=github&utm_medium=readme&utm_campaign=relay-recommend) | 仅收录 | — | — | — | — |
+| 69 | [Moniker](https://folkbench.com/services/aimoniker-top?utm_source=github&utm_medium=readme&utm_campaign=relay-recommend) | 仅收录 | — | — | — | — |
+| 70 | [智惠API](https://folkbench.com/services/api2cn-com?utm_source=github&utm_medium=readme&utm_campaign=relay-recommend) | 仅收录 | — | — | — | — |
+| 71 | [Nexora](https://folkbench.com/services/asia-6901-top?utm_source=github&utm_medium=readme&utm_campaign=relay-recommend) | 仅收录 | — | — | — | — |
+| 72 | [北洛API](https://folkbench.com/services/beiluoxi-xyz?utm_source=github&utm_medium=readme&utm_campaign=relay-recommend) | 仅收录 | — | — | — | — |
+| 73 | [ccgo](https://folkbench.com/services/ccgoai-club?utm_source=github&utm_medium=readme&utm_campaign=relay-recommend) | 仅收录 | — | — | — | — |
+| 74 | [词易](https://folkbench.com/services/chiyicn-com?utm_source=github&utm_medium=readme&utm_campaign=relay-recommend) | 仅收录 | — | — | — | — |
+| 75 | [CodeKey](https://folkbench.com/services/codekey-ai?utm_source=github&utm_medium=readme&utm_campaign=relay-recommend) | 仅收录 | — | — | — | — |
+| 76 | [柯南api](https://folkbench.com/services/conanrelay-com?utm_source=github&utm_medium=readme&utm_campaign=relay-recommend) | 仅收录 | — | — | — | — |
+| 77 | [CrazyRouter](https://folkbench.com/services/crazyrouter-com?utm_source=github&utm_medium=readme&utm_campaign=relay-recommend) | 仅收录 | — | — | — | — |
+| 78 | [DragToken](https://folkbench.com/services/dragtokens-com?utm_source=github&utm_medium=readme&utm_campaign=relay-recommend) | 仅收录 | — | — | — | — |
+| 79 | [GGUUAI](https://folkbench.com/services/gguuai-com?utm_source=github&utm_medium=readme&utm_campaign=relay-recommend) | 仅收录 | — | — | — | — |
+| 80 | [天才程序员](https://folkbench.com/services/gptapis-xyz?utm_source=github&utm_medium=readme&utm_campaign=relay-recommend) | 仅收录 | — | — | — | — |
+| 81 | [河图](https://folkbench.com/services/hetune-top?utm_source=github&utm_medium=readme&utm_campaign=relay-recommend) | 仅收录 | — | — | — | — |
+| 82 | [HHAPI](https://folkbench.com/services/hhapi-xyz?utm_source=github&utm_medium=readme&utm_campaign=relay-recommend) | 仅收录 | — | — | — | — |
+| 83 | [银河算力实验室](https://folkbench.com/services/inai-top?utm_source=github&utm_medium=readme&utm_campaign=relay-recommend) | 仅收录 | — | — | — | — |
+| 84 | [吉吉不降智AI](https://folkbench.com/services/jiji-cc?utm_source=github&utm_medium=readme&utm_campaign=relay-recommend) | 仅收录 | — | — | — | — |
+| 85 | [JiuJiu API](https://folkbench.com/services/jiujiuapi-com?utm_source=github&utm_medium=readme&utm_campaign=relay-recommend) | 仅收录 | — | — | — | — |
+| 86 | [老张API](https://folkbench.com/services/laozhang-ai?utm_source=github&utm_medium=readme&utm_campaign=relay-recommend) | 仅收录 | — | — | — | — |
+| 87 | [灵算](https://folkbench.com/services/lingsuan-si?utm_source=github&utm_medium=readme&utm_campaign=relay-recommend) | 仅收录 | — | — | — | — |
+| 88 | [灵途](https://folkbench.com/services/lingtuapi-net?utm_source=github&utm_medium=readme&utm_campaign=relay-recommend) | 仅收录 | — | — | — | — |
+| 89 | [灵珑AI](https://folkbench.com/services/linlongs-com?utm_source=github&utm_medium=readme&utm_campaign=relay-recommend) | 仅收录 | — | — | — | — |
+| 90 | [Logits Token](https://folkbench.com/services/logitstoken-com?utm_source=github&utm_medium=readme&utm_campaign=relay-recommend) | 仅收录 | — | — | — | — |
+| 91 | [Mirgo](https://folkbench.com/services/mirgo-top?utm_source=github&utm_medium=readme&utm_campaign=relay-recommend) | 仅收录 | — | — | — | — |
+| 92 | [ModCon](https://folkbench.com/services/modcon-top?utm_source=github&utm_medium=readme&utm_campaign=relay-recommend) | 仅收录 | — | — | — | — |
+| 93 | [Moe Api](https://folkbench.com/services/moeapi-cloud?utm_source=github&utm_medium=readme&utm_campaign=relay-recommend) | 仅收录 | — | — | — | — |
+| 94 | [MuMuMix](https://folkbench.com/services/mumumix-com?utm_source=github&utm_medium=readme&utm_campaign=relay-recommend) | 仅收录 | — | — | — | — |
+| 95 | [迈威AI](https://folkbench.com/services/mxwell-ai?utm_source=github&utm_medium=readme&utm_campaign=relay-recommend) | 仅收录 | — | — | — | — |
+| 96 | [MX-AI](https://folkbench.com/services/mxzzz-xyz?utm_source=github&utm_medium=readme&utm_campaign=relay-recommend) | 仅收录 | — | — | — | — |
+| 97 | [猫云API](https://folkbench.com/services/nekocloud-vip?utm_source=github&utm_medium=readme&utm_campaign=relay-recommend) | 仅收录 | — | — | — | — |
+| 98 | [探索AI](https://folkbench.com/services/nexfaro-com?utm_source=github&utm_medium=readme&utm_campaign=relay-recommend) | 仅收录 | — | — | — | — |
+| 99 | [niccom](https://folkbench.com/services/niccom-com-cn?utm_source=github&utm_medium=readme&utm_campaign=relay-recommend) | 仅收录 | — | — | — | — |
+| 100 | [noonoo](https://folkbench.com/services/noonoo-ai?utm_source=github&utm_medium=readme&utm_campaign=relay-recommend) | 仅收录 | — | — | — | — |
+| 101 | [onepay](https://folkbench.com/services/onepayapi-net?utm_source=github&utm_medium=readme&utm_campaign=relay-recommend) | 仅收录 | — | — | — | — |
+| 102 | [橙子AI](https://folkbench.com/services/orange30-top?utm_source=github&utm_medium=readme&utm_campaign=relay-recommend) | 仅收录 | — | — | — | — |
+| 103 | [PackyCode](https://folkbench.com/services/packyapi-ai?utm_source=github&utm_medium=readme&utm_campaign=relay-recommend) | 仅收录 | — | — | — | — |
+| 104 | [relaycore](https://folkbench.com/services/relaycore-cn?utm_source=github&utm_medium=readme&utm_campaign=relay-recommend) | 仅收录 | — | — | — | — |
+| 105 | [SevnX](https://folkbench.com/services/sevnx-lol?utm_source=github&utm_medium=readme&utm_campaign=relay-recommend) | 仅收录 | — | — | — | — |
+| 106 | [SpiderMan-API](https://folkbench.com/services/spiderman-api-com?utm_source=github&utm_medium=readme&utm_campaign=relay-recommend) | 仅收录 | — | — | — | — |
+| 107 | [StarAiLink](https://folkbench.com/services/starlinkaisite-com?utm_source=github&utm_medium=readme&utm_campaign=relay-recommend) | 仅收录 | — | — | — | — |
+| 108 | [速蹬](https://folkbench.com/services/sudeng-cc?utm_source=github&utm_medium=readme&utm_campaign=relay-recommend) | 仅收录 | — | — | — | — |
+| 109 | [sudocode.us](https://folkbench.com/services/sudocode-us?utm_source=github&utm_medium=readme&utm_campaign=relay-recommend) | 仅收录 | — | — | — | — |
+| 110 | [SvenX](https://folkbench.com/services/svenx-top?utm_source=github&utm_medium=readme&utm_campaign=relay-recommend) | 仅收录 | — | — | — | — |
+| 111 | [syhoho API](https://folkbench.com/services/syhoho-com?utm_source=github&utm_medium=readme&utm_campaign=relay-recommend) | 仅收录 | — | — | — | — |
+| 112 | [Token 88](https://folkbench.com/services/t8api-com?utm_source=github&utm_medium=readme&utm_campaign=relay-recommend) | 仅收录 | — | — | — | — |
+| 113 | [tongbatokens](https://folkbench.com/services/tbtk-asia?utm_source=github&utm_medium=readme&utm_campaign=relay-recommend) | 仅收录 | — | — | — | — |
+| 114 | [TokenForAgent](https://folkbench.com/services/tkfora-cn?utm_source=github&utm_medium=readme&utm_campaign=relay-recommend) | 仅收录 | — | — | — | — |
+| 115 | [词元玩家](https://folkbench.com/services/tokenplayer-cn?utm_source=github&utm_medium=readme&utm_campaign=relay-recommend) | 仅收录 | — | — | — | — |
+| 116 | [Toknex](https://folkbench.com/services/toknex-me?utm_source=github&utm_medium=readme&utm_campaign=relay-recommend) | 仅收录 | — | — | — | — |
+| 117 | [ToolCode](https://folkbench.com/services/toolcode-cc?utm_source=github&utm_medium=readme&utm_campaign=relay-recommend) | 仅收录 | — | — | — | — |
+| 118 | [天枢云阙中转站](https://folkbench.com/services/tsyqapi-top?utm_source=github&utm_medium=readme&utm_campaign=relay-recommend) | 仅收录 | — | — | — | — |
+| 119 | [UUAPI](https://folkbench.com/services/uuapi-net?utm_source=github&utm_medium=readme&utm_campaign=relay-recommend) | 仅收录 | — | — | — | — |
+| 120 | [V3 API](https://folkbench.com/services/v3-cm?utm_source=github&utm_medium=readme&utm_campaign=relay-recommend) | 仅收录 | — | — | — | — |
+| 121 | [VelaMost](https://folkbench.com/services/velamost-com?utm_source=github&utm_medium=readme&utm_campaign=relay-recommend) | 仅收录 | — | — | — | — |
+| 122 | [悟空API](https://folkbench.com/services/wkapi-pro?utm_source=github&utm_medium=readme&utm_campaign=relay-recommend) | 仅收录 | — | — | — | — |
+| 123 | [xcode.best](https://folkbench.com/services/xcode-best?utm_source=github&utm_medium=readme&utm_campaign=relay-recommend) | 仅收录 | — | — | — | — |
+| 124 | [远桥云 API](https://folkbench.com/services/yuanqiaoyun-com?utm_source=github&utm_medium=readme&utm_campaign=relay-recommend) | 仅收录 | — | — | — | — |
+| 125 | [云梦](https://folkbench.com/services/yunmeng-sale?utm_source=github&utm_medium=readme&utm_campaign=relay-recommend) | 仅收录 | — | — | — | — |
+| 126 | [云雾API](https://folkbench.com/services/yunwu-ai?utm_source=github&utm_medium=readme&utm_campaign=relay-recommend) | 仅收录 | — | — | — | — |
+| 127 | [云舟AI](https://folkbench.com/services/yunzhouapi-com?utm_source=github&utm_medium=readme&utm_campaign=relay-recommend) | 仅收录 | — | — | — | — |
 
 ### 分站资料卡
 
@@ -288,7 +289,7 @@ Folkbench 列表页的近 24 小时窗口会滚动。某个站点从「暂无成
 #### 1. Modelflare
 
 - Folkbench 详情页：<https://folkbench.com/services/modelflare?utm_source=github&utm_medium=readme&utm_campaign=relay-recommend>
-- 列表页数据：覆盖模型 43，近 24 小时平均可用率 97.9%，首字延迟中位数 1.32 s，API 倍率 0.25×，数据安全 4 级
+- 列表页数据：覆盖模型 44，近 24 小时平均可用率 98.1%，首字延迟中位数 1.31 s，API 倍率 0.25×，数据安全 4 级
 - 服务信息：充值门槛：5 USD；注册赠送：US$0.25；客服响应：随时；支付方式：支付宝、微信支付、银行卡、USDT、PayPal；国内发票：支持；退款：支持
 - 页面列出的优点：持续运营，主体明确：已运营半年以上，由美国有限责任公司 Havenbyte LLC 运营。
 - 页面列出的不足：特惠分组有充值门槛：GPT、Claude 特惠分组分别需要单笔充值 US$20、US$50 才能解锁。
@@ -296,7 +297,7 @@ Folkbench 列表页的近 24 小时窗口会滚动。某个站点从「暂无成
 #### 2. CheapAI
 
 - Folkbench 详情页：<https://folkbench.com/services/cheapai?utm_source=github&utm_medium=readme&utm_campaign=relay-recommend>
-- 列表页数据：覆盖模型 49，近 24 小时平均可用率 95.5%，首字延迟中位数 5.87 s，API 倍率 0.051×，数据安全 3 级
+- 列表页数据：覆盖模型 50，近 24 小时平均可用率 95.8%，首字延迟中位数 6.15 s，API 倍率 0.066×，数据安全 3 级
 - 服务信息：充值门槛：20 USD；注册赠送：无；客服响应：工作日 4 小时内；支付方式：支付宝、微信支付、银行卡、其他；国内发票：支持；退款：有条件
 - 页面列出的优点：价格极低，主打源头中转：官方宣传 0.08 倍费率、1 倍汇率，定位“GPT 源头中转，不限并发”。
 - 页面列出的不足：长上下文场景的可靠性需要加强
@@ -304,744 +305,751 @@ Folkbench 列表页的近 24 小时窗口会滚动。某个站点从「暂无成
 #### 3. Zashmodel
 
 - Folkbench 详情页：<https://folkbench.com/services/zashmodel?utm_source=github&utm_medium=readme&utm_campaign=relay-recommend>
-- 列表页数据：覆盖模型 36，近 24 小时平均可用率 89.0%，首字延迟中位数 12.30 s，API 倍率 0.045×，数据安全 3 级
+- 列表页数据：覆盖模型 36，近 24 小时平均可用率 79.9%，首字延迟中位数 11.64 s，API 倍率 0.045×，数据安全 3 级
 - 服务信息：充值门槛：未提供；注册赠送：未提供；客服响应：未提供；支付方式：微信支付、银行卡、PayPal、其他；国内发票：未核实；退款：未核实
 
 #### 4. 智流 FluxLane
 
 - Folkbench 详情页：<https://folkbench.com/services/fluxlane?utm_source=github&utm_medium=readme&utm_campaign=relay-recommend>
-- 列表页数据：覆盖模型 46，近 24 小时平均可用率 97.0%，首字延迟中位数 4.45 s，API 倍率 0.12×，数据安全 2 级
+- 列表页数据：覆盖模型 47，近 24 小时平均可用率 96.7%，首字延迟中位数 5.38 s，API 倍率 0.12×，数据安全 2 级
 - 服务信息：充值门槛：10 CNY；注册赠送：注册赠送2美元；客服响应：工作日30分钟内；支付方式：支付宝、微信支付；国内发票：支持；退款：支持
 
-#### 5. Cloudbridge
+#### 5. aicode
 
-- Folkbench 详情页：<https://folkbench.com/services/cloudbridge?utm_source=github&utm_medium=readme&utm_campaign=relay-recommend>
-- 列表页数据：覆盖模型 11，近 24 小时平均可用率 100.0%，首字延迟中位数 2.90 s，API 倍率 0.23×，数据安全 0 级
-- 服务信息：充值门槛：1 USD；注册赠送：0.2美元；客服响应：工作日1小时内；支付方式：支付宝、微信支付、银行卡、PayPal、其他；国内发票：不支持；退款：需联系客服
-- 页面列出的优点：在智谱、DeepSeek 等国产模型上具备价格优势
-- 页面列出的不足：提高模型可用率和响应速度
+- Folkbench 详情页：<https://folkbench.com/services/aicode?utm_source=github&utm_medium=readme&utm_campaign=relay-recommend>
+- 列表页数据：覆盖模型 2，近 24 小时平均可用率 100.0%，首字延迟中位数 3.56 s，API 倍率 0.052×，数据安全 0 级
+- 服务信息：充值门槛：未提供；注册赠送：未提供；客服响应：未提供；支付方式：微信支付、支付宝；国内发票：未核实；退款：未核实
 
-#### 6. Fantasy
-
-- Folkbench 详情页：<https://folkbench.com/services/fantasy?utm_source=github&utm_medium=readme&utm_campaign=relay-recommend>
-- 列表页数据：覆盖模型 5，近 24 小时平均可用率 100.0%，首字延迟中位数 4.51 s，API 倍率 0.28×，数据安全 0 级
-- 服务信息：充值门槛：¥10；注册赠送：¥0；客服响应：工作日；支付方式：其他；国内发票：不支持；退款：需联系客服
-
-#### 7. FuelApi
+#### 6. FuelApi
 
 - Folkbench 详情页：<https://folkbench.com/services/fuelapi?utm_source=github&utm_medium=readme&utm_campaign=relay-recommend>
-- 列表页数据：覆盖模型 14，近 24 小时平均可用率 100.0%，首字延迟中位数 4.36 s，API 倍率 0.13×，数据安全 0 级
+- 列表页数据：覆盖模型 14，近 24 小时平均可用率 100.0%，首字延迟中位数 2.21 s，API 倍率 0.13×，数据安全 0 级
 - 服务信息：充值门槛：¥1；注册赠送：未提供；客服响应：基本1小时内；支付方式：支付宝、USDT；国内发票：有条件；退款：需联系客服
+
+#### 7. Grooroute
+
+- Folkbench 详情页：<https://folkbench.com/services/grooroute?utm_source=github&utm_medium=readme&utm_campaign=relay-recommend>
+- 列表页数据：覆盖模型 18，近 24 小时平均可用率 100.0%，首字延迟中位数 3.90 s，API 倍率 0.30×，数据安全 0 级
+- 服务信息：充值门槛：未提供；注册赠送：未提供；客服响应：未提供；支付方式：支付宝、微信支付、银行卡、USDT；国内发票：未核实；退款：未核实
 
 #### 8. 哈吉米 API
 
 - Folkbench 详情页：<https://folkbench.com/services/hajimi?utm_source=github&utm_medium=readme&utm_campaign=relay-recommend>
-- 列表页数据：覆盖模型 31，近 24 小时平均可用率 100.0%，首字延迟中位数 6.65 s，API 倍率 0.10×，数据安全 0 级
+- 列表页数据：覆盖模型 32，近 24 小时平均可用率 100.0%，首字延迟中位数 5.53 s，API 倍率 0.10×，数据安全 0 级
 - 服务信息：充值门槛：未提供；注册赠送：未提供；客服响应：未提供；支付方式：支付宝；国内发票：未核实；退款：未核实
 
-#### 9. sky小站
-
-- Folkbench 详情页：<https://folkbench.com/services/sky?utm_source=github&utm_medium=readme&utm_campaign=relay-recommend>
-- 列表页数据：覆盖模型 4，近 24 小时平均可用率 100.0%，首字延迟中位数 1.86 s，API 倍率 0.010×，数据安全 0 级
-- 服务信息：充值门槛：¥0.5；注册赠送：¥0；客服响应：未提供；支付方式：支付宝；国内发票：不适用；退款：需联系客服
-
-#### 10. 序点算力
-
-- Folkbench 详情页：<https://folkbench.com/services/xudiansuanli?utm_source=github&utm_medium=readme&utm_campaign=relay-recommend>
-- 列表页数据：覆盖模型 27，近 24 小时平均可用率 100.0%，首字延迟中位数 3.69 s，API 倍率 0.045×，数据安全 0 级
-- 服务信息：充值门槛：¥10；注册赠送：未提供；客服响应：无；支付方式：微信支付；国内发票：支持；退款：不支持
-
-#### 11. 破晓
-
-- Folkbench 详情页：<https://folkbench.com/services/poxiao?utm_source=github&utm_medium=readme&utm_campaign=relay-recommend>
-- 列表页数据：覆盖模型 27，近 24 小时平均可用率 99.3%，首字延迟中位数 10.32 s，API 倍率 0.034×，数据安全 0 级
-- 服务信息：充值门槛：¥10；注册赠送：未提供；客服响应：未提供；支付方式：支付宝、微信支付；国内发票：支持；退款：支持
-
-#### 12. aicode
-
-- Folkbench 详情页：<https://folkbench.com/services/aicode?utm_source=github&utm_medium=readme&utm_campaign=relay-recommend>
-- 列表页数据：覆盖模型 2，近 24 小时平均可用率 99.0%，首字延迟中位数 5.88 s，API 倍率 0.052×，数据安全 0 级
-- 服务信息：充值门槛：未提供；注册赠送：未提供；客服响应：未提供；支付方式：微信支付、支付宝；国内发票：未核实；退款：未核实
-
-#### 13. CheapRouter
-
-- Folkbench 详情页：<https://folkbench.com/services/cheaprouter?utm_source=github&utm_medium=readme&utm_campaign=relay-recommend>
-- 列表页数据：覆盖模型 29，近 24 小时平均可用率 99.0%，首字延迟中位数 9.72 s，API 倍率 0.074×，数据安全 0 级
-- 服务信息：充值门槛：¥10；注册赠送：未提供；客服响应：工作日4小时内；支付方式：支付宝、微信支付、银行卡、USDT、其他；国内发票：支持；退款：有条件
-
-#### 14. API 快连
-
-- Folkbench 详情页：<https://folkbench.com/services/apikl-ai?utm_source=github&utm_medium=readme&utm_campaign=relay-recommend>
-- 列表页数据：覆盖模型 47，近 24 小时平均可用率 98.6%，首字延迟中位数 2.40 s，API 倍率 0.15×，数据安全 0 级
-- 服务信息：充值门槛：未提供；注册赠送：未提供；客服响应：未提供；支付方式：支付宝、微信支付、银行卡、USDT；国内发票：未核实；退款：有条件
-
-#### 15. Grooroute
-
-- Folkbench 详情页：<https://folkbench.com/services/grooroute?utm_source=github&utm_medium=readme&utm_campaign=relay-recommend>
-- 列表页数据：覆盖模型 18，近 24 小时平均可用率 97.9%，首字延迟中位数 4.91 s，API 倍率 0.30×，数据安全 0 级
-- 服务信息：充值门槛：未提供；注册赠送：未提供；客服响应：未提供；支付方式：支付宝、微信支付、银行卡、USDT；国内发票：未核实；退款：未核实
-
-#### 16. WoofAPI
-
-- Folkbench 详情页：<https://folkbench.com/services/woof-api?utm_source=github&utm_medium=readme&utm_campaign=relay-recommend>
-- 列表页数据：覆盖模型 34，近 24 小时平均可用率 97.9%，首字延迟中位数 7.74 s，API 倍率 0.069×，数据安全 0 级
-- 服务信息：充值门槛：¥1；注册赠送：¥1；客服响应：工作日1小时内；支付方式：支付宝、USDT；国内发票：支持；退款：支持
-
-#### 17. ZNB.ai
-
-- Folkbench 详情页：<https://folkbench.com/services/znb-ai?utm_source=github&utm_medium=readme&utm_campaign=relay-recommend>
-- 列表页数据：覆盖模型 27，近 24 小时平均可用率 97.9%，首字延迟中位数 3.49 s，API 倍率 0.067×，数据安全 0 级
-- 服务信息：充值门槛：未提供；注册赠送：未提供；客服响应：未提供；支付方式：未提供；国内发票：未提供；退款：未提供
-
-#### 18. Sidrune AI
-
-- Folkbench 详情页：<https://folkbench.com/services/sidrune-ai?utm_source=github&utm_medium=readme&utm_campaign=relay-recommend>
-- 列表页数据：覆盖模型 49，近 24 小时平均可用率 97.9%，首字延迟中位数 2.43 s，API 倍率 0.18×，数据安全 0 级
-- 服务信息：充值门槛：¥10；注册赠送：¥0；客服响应：未提供；支付方式：支付宝、微信支付、USDT；国内发票：支持；退款：支持
-
-#### 19. MiloRouter
-
-- Folkbench 详情页：<https://folkbench.com/services/milorouter?utm_source=github&utm_medium=readme&utm_campaign=relay-recommend>
-- 列表页数据：覆盖模型 19，近 24 小时平均可用率 97.2%，首字延迟中位数 21.06 s，API 倍率 0.050×，数据安全 0 级
-- 服务信息：充值门槛：¥6.75；注册赠送：未提供；客服响应：未提供；支付方式：支付宝、微信支付；国内发票：未核实；退款：未核实
-
-#### 20. Tokex
+#### 9. Tokex
 
 - Folkbench 详情页：<https://folkbench.com/services/tokex?utm_source=github&utm_medium=readme&utm_campaign=relay-recommend>
-- 列表页数据：覆盖模型 9，近 24 小时平均可用率 96.4%，首字延迟中位数 3.25 s，API 倍率 0.28×，数据安全 0 级
+- 列表页数据：覆盖模型 9，近 24 小时平均可用率 100.0%，首字延迟中位数 3.77 s，API 倍率 —，数据安全 0 级
 - 服务信息：充值门槛：$5；注册赠送：$0.01；客服响应：工作日24h内；支付方式：银行卡、微信支付、支付宝、其他；国内发票：未核实；退款：需联系客服
 
-#### 21. 无限星河AI（Infistar）
+#### 10. ZNB.ai
 
-- Folkbench 详情页：<https://folkbench.com/services/infistar?utm_source=github&utm_medium=readme&utm_campaign=relay-recommend>
-- 列表页数据：覆盖模型 61，近 24 小时平均可用率 95.7%，首字延迟中位数 3.45 s，API 倍率 0.45×，数据安全 0 级
-- 服务信息：充值门槛：未提供；注册赠送：未提供；客服响应：未提供；支付方式：支付宝、微信支付；国内发票：未核实；退款：未核实
+- Folkbench 详情页：<https://folkbench.com/services/znb-ai?utm_source=github&utm_medium=readme&utm_campaign=relay-recommend>
+- 列表页数据：覆盖模型 28，近 24 小时平均可用率 100.0%，首字延迟中位数 2.17 s，API 倍率 0.074×，数据安全 0 级
+- 服务信息：充值门槛：未提供；注册赠送：未提供；客服响应：未提供；支付方式：未提供；国内发票：未提供；退款：未提供
 
-#### 22. Apiporter
+#### 11. Sidrune AI
+
+- Folkbench 详情页：<https://folkbench.com/services/sidrune-ai?utm_source=github&utm_medium=readme&utm_campaign=relay-recommend>
+- 列表页数据：覆盖模型 49，近 24 小时平均可用率 99.6%，首字延迟中位数 1.88 s，API 倍率 0.18×，数据安全 0 级
+- 服务信息：充值门槛：¥10；注册赠送：¥0；客服响应：未提供；支付方式：支付宝、微信支付、USDT；国内发票：支持；退款：支持
+
+#### 12. WoofAPI
+
+- Folkbench 详情页：<https://folkbench.com/services/woof-api?utm_source=github&utm_medium=readme&utm_campaign=relay-recommend>
+- 列表页数据：覆盖模型 38，近 24 小时平均可用率 98.9%，首字延迟中位数 4.07 s，API 倍率 0.067×，数据安全 0 级
+- 服务信息：充值门槛：¥1；注册赠送：¥1；客服响应：工作日1小时内；支付方式：支付宝、USDT；国内发票：支持；退款：支持
+
+#### 13. API 快连
+
+- Folkbench 详情页：<https://folkbench.com/services/apikl-ai?utm_source=github&utm_medium=readme&utm_campaign=relay-recommend>
+- 列表页数据：覆盖模型 47，近 24 小时平均可用率 98.6%，首字延迟中位数 1.99 s，API 倍率 0.15×，数据安全 0 级
+- 服务信息：充值门槛：未提供；注册赠送：未提供；客服响应：未提供；支付方式：支付宝、微信支付、银行卡、USDT；国内发票：未核实；退款：有条件
+
+#### 14. 破晓
+
+- Folkbench 详情页：<https://folkbench.com/services/poxiao?utm_source=github&utm_medium=readme&utm_campaign=relay-recommend>
+- 列表页数据：覆盖模型 27，近 24 小时平均可用率 98.3%，首字延迟中位数 7.94 s，API 倍率 0.034×，数据安全 0 级
+- 服务信息：充值门槛：¥10；注册赠送：未提供；客服响应：未提供；支付方式：支付宝、微信支付；国内发票：支持；退款：支持
+
+#### 15. Apiporter
 
 - Folkbench 详情页：<https://folkbench.com/services/apiporter?utm_source=github&utm_medium=readme&utm_campaign=relay-recommend>
-- 列表页数据：覆盖模型 10，近 24 小时平均可用率 93.8%，首字延迟中位数 7.20 s，API 倍率 0.25×，数据安全 0 级
+- 列表页数据：覆盖模型 10，近 24 小时平均可用率 97.9%，首字延迟中位数 2.46 s，API 倍率 0.25×，数据安全 0 级
 - 服务信息：充值门槛：¥5；注册赠送：¥0.4；客服响应：工作日内1小时；支付方式：支付宝、其他；国内发票：支持；退款：需联系客服
 - 页面列出的优点：起充较低，并且支持任意金额可开票
 - 页面列出的不足：增强claude模型的稳定性，减少443出现
 
+#### 16. Fantasy
+
+- Folkbench 详情页：<https://folkbench.com/services/fantasy?utm_source=github&utm_medium=readme&utm_campaign=relay-recommend>
+- 列表页数据：覆盖模型 8，近 24 小时平均可用率 97.9%，首字延迟中位数 4.38 s，API 倍率 0.29×，数据安全 0 级
+- 服务信息：充值门槛：¥10；注册赠送：¥0；客服响应：工作日；支付方式：其他；国内发票：不支持；退款：需联系客服
+
+#### 17. Helstare
+
+- Folkbench 详情页：<https://folkbench.com/services/helstare?utm_source=github&utm_medium=readme&utm_campaign=relay-recommend>
+- 列表页数据：覆盖模型 43，近 24 小时平均可用率 97.9%，首字延迟中位数 8.15 s，API 倍率 0.88×，数据安全 0 级
+- 服务信息：充值门槛：¥1.00；注册赠送：未提供；客服响应：未提供；支付方式：支付宝、微信支付、银行卡；国内发票：未核实；退款：未核实
+
+#### 18. A6api
+
+- Folkbench 详情页：<https://folkbench.com/services/a6api?utm_source=github&utm_medium=readme&utm_campaign=relay-recommend>
+- 列表页数据：覆盖模型 72，近 24 小时平均可用率 95.8%，首字延迟中位数 4.60 s，API 倍率 0.099×，数据安全 0 级
+- 服务信息：充值门槛：¥13.4；注册赠送：¥0.7；客服响应：无；支付方式：支付宝、微信支付、银行卡、USDT、其他；国内发票：支持；退款：需联系客服
+
+#### 19. CheapRouter
+
+- Folkbench 详情页：<https://folkbench.com/services/cheaprouter?utm_source=github&utm_medium=readme&utm_campaign=relay-recommend>
+- 列表页数据：覆盖模型 29，近 24 小时平均可用率 95.2%，首字延迟中位数 9.55 s，API 倍率 0.078×，数据安全 0 级
+- 服务信息：充值门槛：¥10；注册赠送：未提供；客服响应：工作日4小时内；支付方式：支付宝、微信支付、银行卡、USDT、其他；国内发票：支持；退款：有条件
+
+#### 20. MiloRouter
+
+- Folkbench 详情页：<https://folkbench.com/services/milorouter?utm_source=github&utm_medium=readme&utm_campaign=relay-recommend>
+- 列表页数据：覆盖模型 19，近 24 小时平均可用率 93.8%，首字延迟中位数 15.62 s，API 倍率 0.050×，数据安全 0 级
+- 服务信息：充值门槛：¥6.75；注册赠送：未提供；客服响应：未提供；支付方式：支付宝、微信支付；国内发票：未核实；退款：未核实
+
+#### 21. sky小站
+
+- Folkbench 详情页：<https://folkbench.com/services/sky?utm_source=github&utm_medium=readme&utm_campaign=relay-recommend>
+- 列表页数据：覆盖模型 4，近 24 小时平均可用率 93.8%，首字延迟中位数 2.23 s，API 倍率 0.010×，数据安全 0 级
+- 服务信息：充值门槛：¥0.5；注册赠送：¥0；客服响应：未提供；支付方式：支付宝；国内发票：不适用；退款：需联系客服
+
+#### 22. 序点算力
+
+- Folkbench 详情页：<https://folkbench.com/services/xudiansuanli?utm_source=github&utm_medium=readme&utm_campaign=relay-recommend>
+- 列表页数据：覆盖模型 28，近 24 小时平均可用率 93.8%，首字延迟中位数 3.53 s，API 倍率 0.045×，数据安全 0 级
+- 服务信息：充值门槛：¥10；注册赠送：未提供；客服响应：无；支付方式：微信支付；国内发票：支持；退款：不支持
+
 #### 23. IKunCode
 
 - Folkbench 详情页：<https://folkbench.com/services/ikuncode?utm_source=github&utm_medium=readme&utm_campaign=relay-recommend>
-- 列表页数据：覆盖模型 36，近 24 小时平均可用率 91.7%，首字延迟中位数 20.34 s，API 倍率 0.15×，数据安全 0 级
+- 列表页数据：覆盖模型 36，近 24 小时平均可用率 93.6%，首字延迟中位数 11.35 s，API 倍率 0.15×，数据安全 0 级
 - 服务信息：充值门槛：5 CNY；注册赠送：0；客服响应：开票请提前联系客服；支付方式：支付宝、微信支付；国内发票：支持；退款：支持
 - 页面列出的优点：有完善的售后群，客服响应快
 - 页面列出的不足：扩展更多的定价分组
 
-#### 24. Helstare
+#### 24. 无限星河AI（Infistar）
 
-- Folkbench 详情页：<https://folkbench.com/services/helstare?utm_source=github&utm_medium=readme&utm_campaign=relay-recommend>
-- 列表页数据：覆盖模型 43，近 24 小时平均可用率 81.3%，首字延迟中位数 6.32 s，API 倍率 0.91×，数据安全 0 级
-- 服务信息：充值门槛：¥1.00；注册赠送：未提供；客服响应：未提供；支付方式：支付宝、微信支付、银行卡；国内发票：未核实；退款：未核实
+- Folkbench 详情页：<https://folkbench.com/services/infistar?utm_source=github&utm_medium=readme&utm_campaign=relay-recommend>
+- 列表页数据：覆盖模型 62，近 24 小时平均可用率 89.6%，首字延迟中位数 4.57 s，API 倍率 0.45×，数据安全 0 级
+- 服务信息：充值门槛：未提供；注册赠送：未提供；客服响应：未提供；支付方式：支付宝、微信支付；国内发票：未核实；退款：未核实
 
-#### 25. A6api
+#### 25. 灵渠AI网关
 
-- Folkbench 详情页：<https://folkbench.com/services/a6api?utm_source=github&utm_medium=readme&utm_campaign=relay-recommend>
-- 列表页数据：覆盖模型 72，近 24 小时平均可用率 79.2%，首字延迟中位数 16.06 s，API 倍率 0.089×，数据安全 0 级
-- 服务信息：充值门槛：¥13.4；注册赠送：¥0.7；客服响应：无；支付方式：支付宝、微信支付、银行卡、USDT、其他；国内发票：支持；退款：需联系客服
+- Folkbench 详情页：<https://folkbench.com/services/lingqu?utm_source=github&utm_medium=readme&utm_campaign=relay-recommend>
+- 列表页数据：覆盖模型 26，近 24 小时平均可用率 84.6%，首字延迟中位数 1.39 s，API 倍率 0.20×，数据安全 0 级
+- 服务信息：充值门槛：未提供；注册赠送：$3；客服响应：工作日洛杉矶时间；支付方式：支付宝、USDT；国内发票：未核实；退款：支持
 
-#### 26. 飞梁API
+#### 26. Cloudbridge
 
-- Folkbench 详情页：<https://folkbench.com/services/tokenlynk?utm_source=github&utm_medium=readme&utm_campaign=relay-recommend>
-- 列表页数据：覆盖模型 36，近 24 小时平均可用率 20.8%，首字延迟中位数 2.54 s，API 倍率 0.058×，数据安全 0 级
-- 服务信息：充值门槛：¥1；注册赠送：¥1；客服响应：8:00-23:30；支付方式：支付宝、微信支付；国内发票：不支持；退款：有条件
+- Folkbench 详情页：<https://folkbench.com/services/cloudbridge?utm_source=github&utm_medium=readme&utm_campaign=relay-recommend>
+- 列表页数据：覆盖模型 11，近 24 小时平均可用率 39.6%，首字延迟中位数 3.23 s，API 倍率 0.23×，数据安全 0 级
+- 服务信息：充值门槛：1 USD；注册赠送：0.2美元；客服响应：工作日1小时内；支付方式：支付宝、微信支付、银行卡、PayPal、其他；国内发票：不支持；退款：需联系客服
+- 页面列出的优点：在智谱、DeepSeek 等国产模型上具备价格优势
+- 页面列出的不足：提高模型可用率和响应速度
 
 #### 27. open7x
 
 - Folkbench 详情页：<https://folkbench.com/services/open7x?utm_source=github&utm_medium=readme&utm_campaign=relay-recommend>
-- 列表页数据：覆盖模型 4，近 24 小时平均可用率 0.0%，首字延迟中位数 —，API 倍率 0.30×，数据安全 0 级
+- 列表页数据：覆盖模型 4，近 24 小时平均可用率 4.2%，首字延迟中位数 1.38 s，API 倍率 0.30×，数据安全 0 级
 - 服务信息：充值门槛：$10；注册赠送：未提供；客服响应：未提供；支付方式：支付宝；国内发票：不支持；退款：支持
 
-#### 28. 久连 9Link
+#### 28. 飞梁API
+
+- Folkbench 详情页：<https://folkbench.com/services/tokenlynk?utm_source=github&utm_medium=readme&utm_campaign=relay-recommend>
+- 列表页数据：覆盖模型 36，近 24 小时平均可用率 0.0%，首字延迟中位数 —，API 倍率 0.058×，数据安全 0 级
+- 服务信息：充值门槛：¥1；注册赠送：¥1；客服响应：8:00-23:30；支付方式：支付宝、微信支付；国内发票：不支持；退款：有条件
+
+#### 29. 久连 9Link
 
 - Folkbench 详情页：<https://folkbench.com/services/9link?utm_source=github&utm_medium=readme&utm_campaign=relay-recommend>
 - 列表页数据：覆盖模型 6，近 24 小时暂无成功请求记录，API 倍率 0.089×，数据安全 0 级
 - 服务信息：充值门槛：未提供；注册赠送：未提供；客服响应：未提供；支付方式：微信支付、支付宝；国内发票：支持；退款：支持
 
-#### 29. aicentos
+#### 30. aicentos
 
 - Folkbench 详情页：<https://folkbench.com/services/aicentos?utm_source=github&utm_medium=readme&utm_campaign=relay-recommend>
-- 列表页数据：覆盖模型 42，近 24 小时暂无成功请求记录，API 倍率 0.15×，数据安全 0 级
+- 列表页数据：覆盖模型 41，近 24 小时暂无成功请求记录，API 倍率 0.13×，数据安全 0 级
 - 服务信息：充值门槛：未提供；注册赠送：¥1；客服响应：未提供；支付方式：支付宝、微信支付、其他；国内发票：支持；退款：支持
 
-#### 30. AIGROW
+#### 31. AIGROW
 
 - Folkbench 详情页：<https://folkbench.com/services/aigrow?utm_source=github&utm_medium=readme&utm_campaign=relay-recommend>
-- 列表页数据：覆盖模型 4，近 24 小时暂无成功请求记录，API 倍率 —，数据安全 0 级
-- 服务信息：退款：条件支持
+- 列表页数据：覆盖模型 3，近 24 小时暂无成功请求记录，API 倍率 0.50×，数据安全 0 级
+- 服务信息：充值门槛：$10；注册赠送：未提供；客服响应：未提供；支付方式：银行卡、USDT；国内发票：不支持；退款：有条件
 
-#### 31. api.foo
+#### 32. api.foo
 
 - Folkbench 详情页：<https://folkbench.com/services/api-foo?utm_source=github&utm_medium=readme&utm_campaign=relay-recommend>
 - 列表页数据：覆盖模型 38，近 24 小时暂无成功请求记录，API 倍率 0.12×，数据安全 0 级
 - 服务信息：充值门槛：¥5；注册赠送：¥0；客服响应：未提供；支付方式：支付宝、微信支付、银行卡、USDT；国内发票：不支持；退款：需联系客服
 
-#### 32. 超稳API / Stable API
+#### 33. 超稳API / Stable API
 
 - Folkbench 详情页：<https://folkbench.com/services/apiniuma?utm_source=github&utm_medium=readme&utm_campaign=relay-recommend>
-- 列表页数据：覆盖模型 62，近 24 小时暂无成功请求记录，API 倍率 0.17×，数据安全 0 级
+- 列表页数据：覆盖模型 63，近 24 小时暂无成功请求记录，API 倍率 0.18×，数据安全 0 级
+- 服务信息：充值门槛：$1；注册赠送：未提供；客服响应：新加坡时间周一至周五 10:00-17:30（以官网公示客服时间为准）；支付方式：支付宝、微信支付、其他；国内发票：未核实；退款：未核实
 
-#### 33. aruhub API
+#### 34. aruhub API
 
 - Folkbench 详情页：<https://folkbench.com/services/aruhub?utm_source=github&utm_medium=readme&utm_campaign=relay-recommend>
-- 列表页数据：覆盖模型 36，近 24 小时暂无成功请求记录，API 倍率 0.16×，数据安全 0 级
+- 列表页数据：覆盖模型 38，近 24 小时暂无成功请求记录，API 倍率 0.19×，数据安全 0 级
 - 服务信息：充值门槛：未提供；注册赠送：未提供；客服响应：未提供；支付方式：其他；国内发票：未核实；退款：未核实
 
-#### 34. Buytoken
+#### 35. Buytoken
 
 - Folkbench 详情页：<https://folkbench.com/services/buytoken?utm_source=github&utm_medium=readme&utm_campaign=relay-recommend>
-- 列表页数据：覆盖模型 25，近 24 小时暂无成功请求记录，API 倍率 0.13×，数据安全 0 级
+- 列表页数据：覆盖模型 25，近 24 小时暂无成功请求记录，API 倍率 0.14×，数据安全 0 级
 - 服务信息：充值门槛：¥10；注册赠送：未提供；客服响应：无；支付方式：支付宝、微信支付、银行卡；国内发票：支持；退款：支持
 
-#### 35. CDNAI
+#### 36. CDNAI
 
 - Folkbench 详情页：<https://folkbench.com/services/cdnai?utm_source=github&utm_medium=readme&utm_campaign=relay-recommend>
-- 列表页数据：覆盖模型 53，近 24 小时暂无成功请求记录，API 倍率 0.71×，数据安全 0 级
+- 列表页数据：覆盖模型 54，近 24 小时暂无成功请求记录，API 倍率 0.71×，数据安全 0 级
 - 服务信息：充值门槛：未提供；注册赠送：未提供；客服响应：未提供；支付方式：支付宝、微信支付；国内发票：有条件；退款：未核实
 
-#### 36. 传奇AI工厂
+#### 37. 传奇AI工厂
 
 - Folkbench 详情页：<https://folkbench.com/services/chuanqi?utm_source=github&utm_medium=readme&utm_campaign=relay-recommend>
-- 列表页数据：覆盖模型 25，近 24 小时暂无成功请求记录，API 倍率 0.037×，数据安全 0 级
+- 列表页数据：覆盖模型 23，近 24 小时暂无成功请求记录，API 倍率 0.037×，数据安全 0 级
 - 服务信息：充值门槛：¥1；注册赠送：¥0；客服响应：每天8小时；支付方式：微信支付、支付宝、USDT；国内发票：支持；退款：支持
 
-#### 37. COFFEE API
+#### 38. COFFEE API
 
 - Folkbench 详情页：<https://folkbench.com/services/coffee-api?utm_source=github&utm_medium=readme&utm_campaign=relay-recommend>
-- 列表页数据：覆盖模型 19，近 24 小时暂无成功请求记录，API 倍率 0.18×，数据安全 0 级
+- 列表页数据：覆盖模型 17，近 24 小时暂无成功请求记录，API 倍率 0.18×，数据安全 0 级
 - 服务信息：充值门槛：未提供；注册赠送：未提供；客服响应：未提供；支付方式：微信支付、支付宝；国内发票：未核实；退款：未核实
 
-#### 38. DaiApi（D-AI）
+#### 39. DaiApi（D-AI）
 
 - Folkbench 详情页：<https://folkbench.com/services/daiapi?utm_source=github&utm_medium=readme&utm_campaign=relay-recommend>
-- 列表页数据：覆盖模型 19，近 24 小时暂无成功请求记录，API 倍率 0.47×，数据安全 0 级
+- 列表页数据：覆盖模型 31，近 24 小时暂无成功请求记录，API 倍率 2.39×，数据安全 0 级
 - 服务信息：充值门槛：未提供；注册赠送：¥0.1；客服响应：工作日 24 小时内；支付方式：支付宝、微信支付；国内发票：未核实；退款：未核实
 
-#### 39. DeepSider API
+#### 40. DeepSider API
 
 - Folkbench 详情页：<https://folkbench.com/services/deepsiderapi?utm_source=github&utm_medium=readme&utm_campaign=relay-recommend>
-- 列表页数据：覆盖模型 49，近 24 小时暂无成功请求记录，API 倍率 0.49×，数据安全 0 级
+- 列表页数据：覆盖模型 50，近 24 小时暂无成功请求记录，API 倍率 0.49×，数据安全 0 级
 - 服务信息：充值门槛：¥5；注册赠送：未提供；客服响应：工作日5小时内；支付方式：银行卡、支付宝、其他；国内发票：未核实；退款：未核实
 
-#### 40. FlyRouter
+#### 41. FlyRouter
 
 - Folkbench 详情页：<https://folkbench.com/services/flyrouter?utm_source=github&utm_medium=readme&utm_campaign=relay-recommend>
-- 列表页数据：覆盖模型 32，近 24 小时暂无成功请求记录，API 倍率 0.30×，数据安全 0 级
+- 列表页数据：覆盖模型 33，近 24 小时暂无成功请求记录，API 倍率 0.26×，数据安全 0 级
 - 服务信息：充值门槛：$1；注册赠送：$1；客服响应：半小时内；支付方式：银行卡、微信支付、支付宝；国内发票：有条件；退款：有条件
 
-#### 41. Get-E API
+#### 42. Get-E API
 
 - Folkbench 详情页：<https://folkbench.com/services/get-e-api?utm_source=github&utm_medium=readme&utm_campaign=relay-recommend>
 - 列表页数据：覆盖模型 4，近 24 小时暂无成功请求记录，API 倍率 0.067×，数据安全 0 级
 - 服务信息：充值门槛：¥10；注册赠送：¥0.2；客服响应：未提供；支付方式：支付宝；国内发票：不支持；退款：需联系客服
 
-#### 42. GetVibe
+#### 43. GetVibe
 
 - Folkbench 详情页：<https://folkbench.com/services/getvibe?utm_source=github&utm_medium=readme&utm_campaign=relay-recommend>
-- 列表页数据：覆盖模型 35，近 24 小时暂无成功请求记录，API 倍率 0.17×，数据安全 0 级
+- 列表页数据：覆盖模型 34，近 24 小时暂无成功请求记录，API 倍率 0.26×，数据安全 0 级
 - 服务信息：充值门槛：未提供；注册赠送：未提供；客服响应：未提供；支付方式：银行卡、USDT；国内发票：未核实；退款：未核实
 
-#### 43. GQuick AI
+#### 44. GQuick AI
 
 - Folkbench 详情页：<https://folkbench.com/services/gquick-ai?utm_source=github&utm_medium=readme&utm_campaign=relay-recommend>
 - 列表页数据：覆盖模型 11，近 24 小时暂无成功请求记录，API 倍率 0.11×，数据安全 0 级
 - 服务信息：充值门槛：¥10；注册赠送：¥0；客服响应：1小时内；支付方式：微信支付、支付宝、其他；国内发票：未核实；退款：未核实
 
-#### 44. HardysAPI
+#### 45. HardysAPI
 
 - Folkbench 详情页：<https://folkbench.com/services/hardysapi?utm_source=github&utm_medium=readme&utm_campaign=relay-recommend>
-- 列表页数据：覆盖模型 72，近 24 小时暂无成功请求记录，API 倍率 0.25×，数据安全 0 级
+- 列表页数据：覆盖模型 72，近 24 小时暂无成功请求记录，API 倍率 0.24×，数据安全 0 级
 - 服务信息：充值门槛：¥10；注册赠送：¥0.1；客服响应：8小时内；支付方式：微信支付、支付宝、USDT、其他；国内发票：不适用；退款：不支持
 
-#### 45. 无限API
+#### 46. 无限API
 
 - Folkbench 详情页：<https://folkbench.com/services/infai?utm_source=github&utm_medium=readme&utm_campaign=relay-recommend>
-- 列表页数据：覆盖模型 53，近 24 小时暂无成功请求记录，API 倍率 0.79×，数据安全 0 级
+- 列表页数据：覆盖模型 54，近 24 小时暂无成功请求记录，API 倍率 0.79×，数据安全 0 级
 - 服务信息：充值门槛：$1；注册赠送：未提供；客服响应：未提供；支付方式：支付宝、微信支付、USDT、银行卡、其他；国内发票：有条件；退款：支持
 
-#### 46. 金石API
+#### 47. 金石API
 
 - Folkbench 详情页：<https://folkbench.com/services/jinshi?utm_source=github&utm_medium=readme&utm_campaign=relay-recommend>
 - 列表页数据：覆盖模型 30，近 24 小时暂无成功请求记录，API 倍率 0.15×，数据安全 0 级
 - 服务信息：充值门槛：¥1；注册赠送：未提供；客服响应：未提供；支付方式：支付宝、微信支付；国内发票：有条件；退款：未核实
 
-#### 47. LinkAGI
+#### 48. LinkAGI
 
 - Folkbench 详情页：<https://folkbench.com/services/linkagi?utm_source=github&utm_medium=readme&utm_campaign=relay-recommend>
 - 列表页数据：覆盖模型 23，近 24 小时暂无成功请求记录，API 倍率 0.20×，数据安全 0 级
 - 服务信息：充值门槛：未提供；注册赠送：¥0；客服响应：未提供；支付方式：支付宝、微信支付；国内发票：未核实；退款：未核实
 
-#### 48. LinsuAI
+#### 49. LinsuAI
 
 - Folkbench 详情页：<https://folkbench.com/services/linsuai?utm_source=github&utm_medium=readme&utm_campaign=relay-recommend>
 - 列表页数据：覆盖模型 35，近 24 小时暂无成功请求记录，API 倍率 0.15×，数据安全 0 级
 - 服务信息：充值门槛：¥5；注册赠送：未提供；客服响应：未提供；支付方式：支付宝、微信支付；国内发票：支持；退款：支持
 
-#### 49. 简渡API
+#### 50. 简渡API
 
 - Folkbench 详情页：<https://folkbench.com/services/merchant-cd814303-0b7?utm_source=github&utm_medium=readme&utm_campaign=relay-recommend>
 - 列表页数据：覆盖模型 —，近 24 小时暂无成功请求记录，API 倍率 —，数据安全 0 级
 
-#### 50. ModelPod
+#### 51. ModelPod
 
 - Folkbench 详情页：<https://folkbench.com/services/modelpod?utm_source=github&utm_medium=readme&utm_campaign=relay-recommend>
-- 列表页数据：覆盖模型 25，近 24 小时暂无成功请求记录，API 倍率 0.15×，数据安全 0 级
+- 列表页数据：覆盖模型 27，近 24 小时暂无成功请求记录，API 倍率 0.26×，数据安全 0 级
 - 服务信息：充值门槛：¥10；注册赠送：¥0；客服响应：未提供；支付方式：支付宝、微信支付、银行卡；国内发票：有条件；退款：未核实
 
-#### 51. 钠 API
+#### 52. 钠 API
 
 - Folkbench 详情页：<https://folkbench.com/services/naapi?utm_source=github&utm_medium=readme&utm_campaign=relay-recommend>
-- 列表页数据：覆盖模型 36，近 24 小时暂无成功请求记录，API 倍率 17.14×，数据安全 0 级
+- 列表页数据：覆盖模型 35，近 24 小时暂无成功请求记录，API 倍率 16.02×，数据安全 0 级
 - 服务信息：充值门槛：¥2；注册赠送：¥0；客服响应：工作日上班时间2小时内 晚上睡觉可能不在；支付方式：微信支付、支付宝、USDT；国内发票：有条件；退款：支持
 
-#### 52. NexoToken
+#### 53. NexoToken
 
 - Folkbench 详情页：<https://folkbench.com/services/nexotoken?utm_source=github&utm_medium=readme&utm_campaign=relay-recommend>
-- 列表页数据：覆盖模型 42，近 24 小时暂无成功请求记录，API 倍率 0.16×，数据安全 0 级
+- 列表页数据：覆盖模型 43，近 24 小时暂无成功请求记录，API 倍率 0.21×，数据安全 0 级
 - 服务信息：充值门槛：未提供；注册赠送：未提供；客服响应：未提供；支付方式：支付宝、微信支付；国内发票：支持；退款：需联系客服
 
-#### 53. 千流 API
+#### 54. 千流 API
 
 - Folkbench 详情页：<https://folkbench.com/services/plusapi?utm_source=github&utm_medium=readme&utm_campaign=relay-recommend>
-- 列表页数据：覆盖模型 7，近 24 小时暂无成功请求记录，API 倍率 0.39×，数据安全 0 级
+- 列表页数据：覆盖模型 6，近 24 小时暂无成功请求记录，API 倍率 0.39×，数据安全 0 级
 - 服务信息：充值门槛：$1；注册赠送：未提供；客服响应：未提供；支付方式：支付宝、微信支付；国内发票：未核实；退款：未核实
 
-#### 54. 兽浮云中转站
+#### 55. 兽浮云中转站
 
 - Folkbench 详情页：<https://folkbench.com/services/shoufuyun?utm_source=github&utm_medium=readme&utm_campaign=relay-recommend>
 - 列表页数据：覆盖模型 2，近 24 小时暂无成功请求记录，API 倍率 —，数据安全 0 级
 - 服务信息：充值门槛：¥10；注册赠送：未提供；客服响应：全天；支付方式：微信支付、支付宝；国内发票：不适用；退款：支持
 
-#### 55. SU8 Codes
+#### 56. SU8 Codes
 
 - Folkbench 详情页：<https://folkbench.com/services/su8-codes?utm_source=github&utm_medium=readme&utm_campaign=relay-recommend>
 - 列表页数据：覆盖模型 —，近 24 小时暂无成功请求记录，API 倍率 —，数据安全 0 级
 
-#### 56. TokenMilo
+#### 57. TokenMilo
 
 - Folkbench 详情页：<https://folkbench.com/services/tokenmilo?utm_source=github&utm_medium=readme&utm_campaign=relay-recommend>
-- 列表页数据：覆盖模型 15，近 24 小时暂无成功请求记录，API 倍率 0.21×，数据安全 0 级
+- 列表页数据：覆盖模型 15，近 24 小时暂无成功请求记录，API 倍率 0.22×，数据安全 0 级
 - 服务信息：充值门槛：¥50；注册赠送：未提供；客服响应：北京时间 9:00–22:00 在线；支付方式：微信支付；国内发票：不支持；退款：有条件
 
-#### 57. 万钥 Wanyra API
+#### 58. 万钥 Wanyra API
 
 - Folkbench 详情页：<https://folkbench.com/services/wanyra?utm_source=github&utm_medium=readme&utm_campaign=relay-recommend>
-- 列表页数据：覆盖模型 8，近 24 小时暂无成功请求记录，API 倍率 0.62×，数据安全 0 级
+- 列表页数据：覆盖模型 8，近 24 小时暂无成功请求记录，API 倍率 0.44×，数据安全 0 级
 - 服务信息：充值门槛：未提供；注册赠送：未提供；客服响应：未提供；支付方式：支付宝、微信支付、PayPal；国内发票：未核实；退款：未核实
 
-#### 58. 悟空API
+#### 59. 悟空API
 
 - Folkbench 详情页：<https://folkbench.com/services/wukong?utm_source=github&utm_medium=readme&utm_campaign=relay-recommend>
 - 列表页数据：覆盖模型 36，近 24 小时暂无成功请求记录，API 倍率 0.11×，数据安全 0 级
 - 服务信息：充值门槛：¥1；注册赠送：未提供；客服响应：未提供；支付方式：支付宝、微信支付；国内发票：支持；退款：支持
 
-#### 59. XINGYI API
+#### 60. XINGYI API
 
 - Folkbench 详情页：<https://folkbench.com/services/xingyi-api?utm_source=github&utm_medium=readme&utm_campaign=relay-recommend>
 - 列表页数据：覆盖模型 —，近 24 小时暂无成功请求记录，API 倍率 —，数据安全 0 级
 
-#### 60. xxapi
+#### 61. xxapi
 
 - Folkbench 详情页：<https://folkbench.com/services/xxapi?utm_source=github&utm_medium=readme&utm_campaign=relay-recommend>
 - 列表页数据：覆盖模型 17，近 24 小时暂无成功请求记录，API 倍率 0.24×，数据安全 0 级
 - 服务信息：充值门槛：¥10；注册赠送：未提供；客服响应：未提供；支付方式：支付宝、微信支付；国内发票：未核实；退款：未核实
 
-#### 61. yukinahub
+#### 62. yukinahub
 
 - Folkbench 详情页：<https://folkbench.com/services/yukinahub?utm_source=github&utm_medium=readme&utm_campaign=relay-recommend>
 - 列表页数据：覆盖模型 34，近 24 小时暂无成功请求记录，API 倍率 0.038×，数据安全 0 级
 - 服务信息：充值门槛：¥10；注册赠送：未提供；客服响应：无；支付方式：支付宝、微信支付、USDT；国内发票：未核实；退款：未核实
 
-#### 62. 云兔 (YuntuToken)
+#### 63. 云兔 (YuntuToken)
 
 - Folkbench 详情页：<https://folkbench.com/services/yuntuflow?utm_source=github&utm_medium=readme&utm_campaign=relay-recommend>
 - 列表页数据：覆盖模型 13，近 24 小时暂无成功请求记录，API 倍率 0.15×，数据安全 0 级
 - 服务信息：充值门槛：未提供；注册赠送：未提供；客服响应：未提供；支付方式：支付宝、微信支付；国内发票：支持；退款：不支持
 
-#### 63. 147AI
+#### 64. 147AI
 
 - Folkbench 详情页：<https://folkbench.com/services/147ai-com?utm_source=github&utm_medium=readme&utm_campaign=relay-recommend>
 - 列表页标注为「仅收录」：页面说明仅收录站只录入公开价格，列表上不给出近 24 小时可用率和首字延迟。API 倍率与数据安全以详情页为准。
 - 服务信息：充值门槛：未核实；注册赠送：未核实；支付方式：未核实；国内发票：未核实；退款：未核实
 
-#### 64. 4SAPI
+#### 65. 4SAPI
 
 - Folkbench 详情页：<https://folkbench.com/services/4sapi-com?utm_source=github&utm_medium=readme&utm_campaign=relay-recommend>
 - 列表页标注为「仅收录」：页面说明仅收录站只录入公开价格，列表上不给出近 24 小时可用率和首字延迟。API 倍率与数据安全以详情页为准。
 - 服务信息：充值门槛：未核实；注册赠送：未核实；支付方式：未核实；国内发票：未核实；退款：未核实
 
-#### 65. GGAPI
+#### 66. GGAPI
 
 - Folkbench 详情页：<https://folkbench.com/services/521cgg-com?utm_source=github&utm_medium=readme&utm_campaign=relay-recommend>
 - 列表页标注为「仅收录」：页面说明仅收录站只录入公开价格，列表上不给出近 24 小时可用率和首字延迟。API 倍率与数据安全以详情页为准。
 - 服务信息：充值门槛：未核实；注册赠送：未核实；支付方式：未核实；国内发票：未核实；退款：未核实
 
-#### 66. 元初AI
+#### 67. 元初AI
 
 - Folkbench 详情页：<https://folkbench.com/services/ai-yuanc-icu?utm_source=github&utm_medium=readme&utm_campaign=relay-recommend>
 - 列表页标注为「仅收录」：页面说明仅收录站只录入公开价格，列表上不给出近 24 小时可用率和首字延迟。API 倍率与数据安全以详情页为准。
 - 服务信息：充值门槛：未核实；注册赠送：未核实；支付方式：未核实；国内发票：未核实；退款：未核实
 
-#### 67. iKunAPI
+#### 68. iKunAPI
 
 - Folkbench 详情页：<https://folkbench.com/services/aikun-uk?utm_source=github&utm_medium=readme&utm_campaign=relay-recommend>
 - 列表页标注为「仅收录」：页面说明仅收录站只录入公开价格，列表上不给出近 24 小时可用率和首字延迟。API 倍率与数据安全以详情页为准。
 - 服务信息：充值门槛：未核实；注册赠送：未核实；支付方式：未核实；国内发票：未核实；退款：未核实
 
-#### 68. Moniker
+#### 69. Moniker
 
 - Folkbench 详情页：<https://folkbench.com/services/aimoniker-top?utm_source=github&utm_medium=readme&utm_campaign=relay-recommend>
 - 列表页标注为「仅收录」：页面说明仅收录站只录入公开价格，列表上不给出近 24 小时可用率和首字延迟。API 倍率与数据安全以详情页为准。
 - 服务信息：充值门槛：未核实；注册赠送：未核实；支付方式：未核实；国内发票：未核实；退款：未核实
 
-#### 69. 智惠API
+#### 70. 智惠API
 
 - Folkbench 详情页：<https://folkbench.com/services/api2cn-com?utm_source=github&utm_medium=readme&utm_campaign=relay-recommend>
 - 列表页标注为「仅收录」：页面说明仅收录站只录入公开价格，列表上不给出近 24 小时可用率和首字延迟。API 倍率与数据安全以详情页为准。
 - 服务信息：充值门槛：未核实；注册赠送：未核实；支付方式：未核实；国内发票：未核实；退款：未核实
 
-#### 70. Nexora
+#### 71. Nexora
 
 - Folkbench 详情页：<https://folkbench.com/services/asia-6901-top?utm_source=github&utm_medium=readme&utm_campaign=relay-recommend>
 - 列表页标注为「仅收录」：页面说明仅收录站只录入公开价格，列表上不给出近 24 小时可用率和首字延迟。API 倍率与数据安全以详情页为准。
 - 服务信息：充值门槛：未核实；注册赠送：未核实；支付方式：未核实；国内发票：未核实；退款：未核实
 
-#### 71. 北洛API
+#### 72. 北洛API
 
 - Folkbench 详情页：<https://folkbench.com/services/beiluoxi-xyz?utm_source=github&utm_medium=readme&utm_campaign=relay-recommend>
 - 列表页标注为「仅收录」：页面说明仅收录站只录入公开价格，列表上不给出近 24 小时可用率和首字延迟。API 倍率与数据安全以详情页为准。
 - 服务信息：充值门槛：未核实；注册赠送：未核实；支付方式：未核实；国内发票：未核实；退款：未核实
 
-#### 72. ccgo
+#### 73. ccgo
 
 - Folkbench 详情页：<https://folkbench.com/services/ccgoai-club?utm_source=github&utm_medium=readme&utm_campaign=relay-recommend>
 - 列表页标注为「仅收录」：页面说明仅收录站只录入公开价格，列表上不给出近 24 小时可用率和首字延迟。API 倍率与数据安全以详情页为准。
 - 服务信息：充值门槛：未核实；注册赠送：未核实；支付方式：未核实；国内发票：未核实；退款：未核实
 
-#### 73. 词易
+#### 74. 词易
 
 - Folkbench 详情页：<https://folkbench.com/services/chiyicn-com?utm_source=github&utm_medium=readme&utm_campaign=relay-recommend>
 - 列表页标注为「仅收录」：页面说明仅收录站只录入公开价格，列表上不给出近 24 小时可用率和首字延迟。API 倍率与数据安全以详情页为准。
 - 服务信息：充值门槛：未核实；注册赠送：未核实；支付方式：未核实；国内发票：未核实；退款：未核实
 
-#### 74. CodeKey
+#### 75. CodeKey
 
 - Folkbench 详情页：<https://folkbench.com/services/codekey-ai?utm_source=github&utm_medium=readme&utm_campaign=relay-recommend>
 - 列表页标注为「仅收录」：页面说明仅收录站只录入公开价格，列表上不给出近 24 小时可用率和首字延迟。API 倍率与数据安全以详情页为准。
 - 服务信息：充值门槛：未核实；注册赠送：未核实；支付方式：未核实；国内发票：未核实；退款：未核实
 
-#### 75. 柯南api
+#### 76. 柯南api
 
 - Folkbench 详情页：<https://folkbench.com/services/conanrelay-com?utm_source=github&utm_medium=readme&utm_campaign=relay-recommend>
 - 列表页标注为「仅收录」：页面说明仅收录站只录入公开价格，列表上不给出近 24 小时可用率和首字延迟。API 倍率与数据安全以详情页为准。
 - 服务信息：充值门槛：未核实；注册赠送：未核实；支付方式：未核实；国内发票：未核实；退款：未核实
 
-#### 76. CrazyRouter
+#### 77. CrazyRouter
 
 - Folkbench 详情页：<https://folkbench.com/services/crazyrouter-com?utm_source=github&utm_medium=readme&utm_campaign=relay-recommend>
 - 列表页标注为「仅收录」：页面说明仅收录站只录入公开价格，列表上不给出近 24 小时可用率和首字延迟。API 倍率与数据安全以详情页为准。
 - 服务信息：充值门槛：未核实；注册赠送：未核实；支付方式：未核实；国内发票：未核实；退款：未核实
 
-#### 77. DragToken
+#### 78. DragToken
 
 - Folkbench 详情页：<https://folkbench.com/services/dragtokens-com?utm_source=github&utm_medium=readme&utm_campaign=relay-recommend>
 - 列表页标注为「仅收录」：页面说明仅收录站只录入公开价格，列表上不给出近 24 小时可用率和首字延迟。API 倍率与数据安全以详情页为准。
 - 服务信息：充值门槛：未核实；注册赠送：未核实；支付方式：未核实；国内发票：未核实；退款：未核实
 
-#### 78. GGUUAI
+#### 79. GGUUAI
 
 - Folkbench 详情页：<https://folkbench.com/services/gguuai-com?utm_source=github&utm_medium=readme&utm_campaign=relay-recommend>
 - 列表页标注为「仅收录」：页面说明仅收录站只录入公开价格，列表上不给出近 24 小时可用率和首字延迟。API 倍率与数据安全以详情页为准。
 - 服务信息：充值门槛：未核实；注册赠送：未核实；支付方式：未核实；国内发票：未核实；退款：未核实
 
-#### 79. 天才程序员
+#### 80. 天才程序员
 
 - Folkbench 详情页：<https://folkbench.com/services/gptapis-xyz?utm_source=github&utm_medium=readme&utm_campaign=relay-recommend>
 - 列表页标注为「仅收录」：页面说明仅收录站只录入公开价格，列表上不给出近 24 小时可用率和首字延迟。API 倍率与数据安全以详情页为准。
 - 服务信息：充值门槛：未核实；注册赠送：未核实；支付方式：未核实；国内发票：未核实；退款：未核实
 
-#### 80. 河图
+#### 81. 河图
 
 - Folkbench 详情页：<https://folkbench.com/services/hetune-top?utm_source=github&utm_medium=readme&utm_campaign=relay-recommend>
 - 列表页标注为「仅收录」：页面说明仅收录站只录入公开价格，列表上不给出近 24 小时可用率和首字延迟。API 倍率与数据安全以详情页为准。
 - 服务信息：充值门槛：未核实；注册赠送：未核实；支付方式：未核实；国内发票：未核实；退款：未核实
 
-#### 81. HHAPI
+#### 82. HHAPI
 
 - Folkbench 详情页：<https://folkbench.com/services/hhapi-xyz?utm_source=github&utm_medium=readme&utm_campaign=relay-recommend>
 - 列表页标注为「仅收录」：页面说明仅收录站只录入公开价格，列表上不给出近 24 小时可用率和首字延迟。API 倍率与数据安全以详情页为准。
 - 服务信息：充值门槛：未核实；注册赠送：未核实；支付方式：未核实；国内发票：未核实；退款：未核实
 
-#### 82. 银河算力实验室
+#### 83. 银河算力实验室
 
 - Folkbench 详情页：<https://folkbench.com/services/inai-top?utm_source=github&utm_medium=readme&utm_campaign=relay-recommend>
 - 列表页标注为「仅收录」：页面说明仅收录站只录入公开价格，列表上不给出近 24 小时可用率和首字延迟。API 倍率与数据安全以详情页为准。
 - 服务信息：充值门槛：未核实；注册赠送：未核实；支付方式：未核实；国内发票：未核实；退款：未核实
 
-#### 83. 吉吉不降智AI
+#### 84. 吉吉不降智AI
 
 - Folkbench 详情页：<https://folkbench.com/services/jiji-cc?utm_source=github&utm_medium=readme&utm_campaign=relay-recommend>
 - 列表页标注为「仅收录」：页面说明仅收录站只录入公开价格，列表上不给出近 24 小时可用率和首字延迟。API 倍率与数据安全以详情页为准。
 - 服务信息：充值门槛：未核实；注册赠送：未核实；支付方式：未核实；国内发票：未核实；退款：未核实
 
-#### 84. JiuJiu API
+#### 85. JiuJiu API
 
 - Folkbench 详情页：<https://folkbench.com/services/jiujiuapi-com?utm_source=github&utm_medium=readme&utm_campaign=relay-recommend>
 - 列表页标注为「仅收录」：页面说明仅收录站只录入公开价格，列表上不给出近 24 小时可用率和首字延迟。API 倍率与数据安全以详情页为准。
 - 服务信息：充值门槛：未核实；注册赠送：未核实；支付方式：未核实；国内发票：未核实；退款：未核实
 
-#### 85. 老张API
+#### 86. 老张API
 
 - Folkbench 详情页：<https://folkbench.com/services/laozhang-ai?utm_source=github&utm_medium=readme&utm_campaign=relay-recommend>
 - 列表页标注为「仅收录」：页面说明仅收录站只录入公开价格，列表上不给出近 24 小时可用率和首字延迟。API 倍率与数据安全以详情页为准。
 - 服务信息：充值门槛：未核实；注册赠送：未核实；支付方式：未核实；国内发票：未核实；退款：未核实
 
-#### 86. 灵算
+#### 87. 灵算
 
 - Folkbench 详情页：<https://folkbench.com/services/lingsuan-si?utm_source=github&utm_medium=readme&utm_campaign=relay-recommend>
 - 列表页标注为「仅收录」：页面说明仅收录站只录入公开价格，列表上不给出近 24 小时可用率和首字延迟。API 倍率与数据安全以详情页为准。
 - 服务信息：充值门槛：未核实；注册赠送：未核实；支付方式：未核实；国内发票：未核实；退款：未核实
 
-#### 87. 灵途
+#### 88. 灵途
 
 - Folkbench 详情页：<https://folkbench.com/services/lingtuapi-net?utm_source=github&utm_medium=readme&utm_campaign=relay-recommend>
 - 列表页标注为「仅收录」：页面说明仅收录站只录入公开价格，列表上不给出近 24 小时可用率和首字延迟。API 倍率与数据安全以详情页为准。
 - 服务信息：充值门槛：未核实；注册赠送：未核实；支付方式：未核实；国内发票：未核实；退款：未核实
 
-#### 88. 灵珑AI
+#### 89. 灵珑AI
 
 - Folkbench 详情页：<https://folkbench.com/services/linlongs-com?utm_source=github&utm_medium=readme&utm_campaign=relay-recommend>
 - 列表页标注为「仅收录」：页面说明仅收录站只录入公开价格，列表上不给出近 24 小时可用率和首字延迟。API 倍率与数据安全以详情页为准。
 - 服务信息：充值门槛：未核实；注册赠送：未核实；支付方式：未核实；国内发票：未核实；退款：未核实
 
-#### 89. Logits Token
+#### 90. Logits Token
 
 - Folkbench 详情页：<https://folkbench.com/services/logitstoken-com?utm_source=github&utm_medium=readme&utm_campaign=relay-recommend>
 - 列表页标注为「仅收录」：页面说明仅收录站只录入公开价格，列表上不给出近 24 小时可用率和首字延迟。API 倍率与数据安全以详情页为准。
 - 服务信息：充值门槛：未核实；注册赠送：未核实；支付方式：未核实；国内发票：未核实；退款：未核实
 
-#### 90. Mirgo
+#### 91. Mirgo
 
 - Folkbench 详情页：<https://folkbench.com/services/mirgo-top?utm_source=github&utm_medium=readme&utm_campaign=relay-recommend>
 - 列表页标注为「仅收录」：页面说明仅收录站只录入公开价格，列表上不给出近 24 小时可用率和首字延迟。API 倍率与数据安全以详情页为准。
 - 服务信息：充值门槛：未核实；注册赠送：未核实；支付方式：未核实；国内发票：未核实；退款：未核实
 
-#### 91. ModCon
+#### 92. ModCon
 
 - Folkbench 详情页：<https://folkbench.com/services/modcon-top?utm_source=github&utm_medium=readme&utm_campaign=relay-recommend>
 - 列表页标注为「仅收录」：页面说明仅收录站只录入公开价格，列表上不给出近 24 小时可用率和首字延迟。API 倍率与数据安全以详情页为准。
 - 服务信息：充值门槛：未核实；注册赠送：未核实；支付方式：未核实；国内发票：未核实；退款：未核实
 
-#### 92. Moe Api
+#### 93. Moe Api
 
 - Folkbench 详情页：<https://folkbench.com/services/moeapi-cloud?utm_source=github&utm_medium=readme&utm_campaign=relay-recommend>
 - 列表页标注为「仅收录」：页面说明仅收录站只录入公开价格，列表上不给出近 24 小时可用率和首字延迟。API 倍率与数据安全以详情页为准。
 - 服务信息：充值门槛：未核实；注册赠送：未核实；支付方式：未核实；国内发票：未核实；退款：未核实
 
-#### 93. MuMuMix
+#### 94. MuMuMix
 
 - Folkbench 详情页：<https://folkbench.com/services/mumumix-com?utm_source=github&utm_medium=readme&utm_campaign=relay-recommend>
 - 列表页标注为「仅收录」：页面说明仅收录站只录入公开价格，列表上不给出近 24 小时可用率和首字延迟。API 倍率与数据安全以详情页为准。
 - 服务信息：充值门槛：未核实；注册赠送：未核实；支付方式：未核实；国内发票：未核实；退款：未核实
 
-#### 94. 迈威AI
+#### 95. 迈威AI
 
 - Folkbench 详情页：<https://folkbench.com/services/mxwell-ai?utm_source=github&utm_medium=readme&utm_campaign=relay-recommend>
 - 列表页标注为「仅收录」：页面说明仅收录站只录入公开价格，列表上不给出近 24 小时可用率和首字延迟。API 倍率与数据安全以详情页为准。
 - 服务信息：充值门槛：未核实；注册赠送：未核实；支付方式：未核实；国内发票：未核实；退款：未核实
 
-#### 95. MX-AI
+#### 96. MX-AI
 
 - Folkbench 详情页：<https://folkbench.com/services/mxzzz-xyz?utm_source=github&utm_medium=readme&utm_campaign=relay-recommend>
 - 列表页标注为「仅收录」：页面说明仅收录站只录入公开价格，列表上不给出近 24 小时可用率和首字延迟。API 倍率与数据安全以详情页为准。
 - 服务信息：充值门槛：未核实；注册赠送：未核实；支付方式：未核实；国内发票：未核实；退款：未核实
 
-#### 96. 猫云API
+#### 97. 猫云API
 
 - Folkbench 详情页：<https://folkbench.com/services/nekocloud-vip?utm_source=github&utm_medium=readme&utm_campaign=relay-recommend>
 - 列表页标注为「仅收录」：页面说明仅收录站只录入公开价格，列表上不给出近 24 小时可用率和首字延迟。API 倍率与数据安全以详情页为准。
 - 服务信息：充值门槛：未核实；注册赠送：未核实；支付方式：未核实；国内发票：未核实；退款：未核实
 
-#### 97. 探索AI
+#### 98. 探索AI
 
 - Folkbench 详情页：<https://folkbench.com/services/nexfaro-com?utm_source=github&utm_medium=readme&utm_campaign=relay-recommend>
 - 列表页标注为「仅收录」：页面说明仅收录站只录入公开价格，列表上不给出近 24 小时可用率和首字延迟。API 倍率与数据安全以详情页为准。
 - 服务信息：充值门槛：未核实；注册赠送：未核实；支付方式：未核实；国内发票：未核实；退款：未核实
 
-#### 98. niccom
+#### 99. niccom
 
 - Folkbench 详情页：<https://folkbench.com/services/niccom-com-cn?utm_source=github&utm_medium=readme&utm_campaign=relay-recommend>
 - 列表页标注为「仅收录」：页面说明仅收录站只录入公开价格，列表上不给出近 24 小时可用率和首字延迟。API 倍率与数据安全以详情页为准。
 - 服务信息：充值门槛：未核实；注册赠送：未核实；支付方式：未核实；国内发票：未核实；退款：未核实
 
-#### 99. noonoo
+#### 100. noonoo
 
 - Folkbench 详情页：<https://folkbench.com/services/noonoo-ai?utm_source=github&utm_medium=readme&utm_campaign=relay-recommend>
 - 列表页标注为「仅收录」：页面说明仅收录站只录入公开价格，列表上不给出近 24 小时可用率和首字延迟。API 倍率与数据安全以详情页为准。
 - 服务信息：充值门槛：未核实；注册赠送：未核实；支付方式：未核实；国内发票：未核实；退款：未核实
 
-#### 100. onepay
+#### 101. onepay
 
 - Folkbench 详情页：<https://folkbench.com/services/onepayapi-net?utm_source=github&utm_medium=readme&utm_campaign=relay-recommend>
 - 列表页标注为「仅收录」：页面说明仅收录站只录入公开价格，列表上不给出近 24 小时可用率和首字延迟。API 倍率与数据安全以详情页为准。
 - 服务信息：充值门槛：未核实；注册赠送：未核实；支付方式：未核实；国内发票：未核实；退款：未核实
 
-#### 101. 橙子AI
+#### 102. 橙子AI
 
 - Folkbench 详情页：<https://folkbench.com/services/orange30-top?utm_source=github&utm_medium=readme&utm_campaign=relay-recommend>
 - 列表页标注为「仅收录」：页面说明仅收录站只录入公开价格，列表上不给出近 24 小时可用率和首字延迟。API 倍率与数据安全以详情页为准。
 - 服务信息：充值门槛：未核实；注册赠送：未核实；支付方式：未核实；国内发票：未核实；退款：未核实
 
-#### 102. PackyCode
+#### 103. PackyCode
 
 - Folkbench 详情页：<https://folkbench.com/services/packyapi-ai?utm_source=github&utm_medium=readme&utm_campaign=relay-recommend>
 - 列表页标注为「仅收录」：页面说明仅收录站只录入公开价格，列表上不给出近 24 小时可用率和首字延迟。API 倍率与数据安全以详情页为准。
 - 服务信息：充值门槛：未核实；注册赠送：未核实；支付方式：未核实；国内发票：未核实；退款：未核实
 
-#### 103. relaycore
+#### 104. relaycore
 
 - Folkbench 详情页：<https://folkbench.com/services/relaycore-cn?utm_source=github&utm_medium=readme&utm_campaign=relay-recommend>
 - 列表页标注为「仅收录」：页面说明仅收录站只录入公开价格，列表上不给出近 24 小时可用率和首字延迟。API 倍率与数据安全以详情页为准。
 - 服务信息：充值门槛：未核实；注册赠送：未核实；支付方式：未核实；国内发票：未核实；退款：未核实
 
-#### 104. SevnX
+#### 105. SevnX
 
 - Folkbench 详情页：<https://folkbench.com/services/sevnx-lol?utm_source=github&utm_medium=readme&utm_campaign=relay-recommend>
 - 列表页标注为「仅收录」：页面说明仅收录站只录入公开价格，列表上不给出近 24 小时可用率和首字延迟。API 倍率与数据安全以详情页为准。
 - 服务信息：充值门槛：未核实；注册赠送：未核实；支付方式：未核实；国内发票：未核实；退款：未核实
 
-#### 105. SpiderMan-API
+#### 106. SpiderMan-API
 
 - Folkbench 详情页：<https://folkbench.com/services/spiderman-api-com?utm_source=github&utm_medium=readme&utm_campaign=relay-recommend>
 - 列表页标注为「仅收录」：页面说明仅收录站只录入公开价格，列表上不给出近 24 小时可用率和首字延迟。API 倍率与数据安全以详情页为准。
 - 服务信息：充值门槛：未核实；注册赠送：未核实；支付方式：未核实；国内发票：未核实；退款：未核实
 
-#### 106. StarAiLink
+#### 107. StarAiLink
 
 - Folkbench 详情页：<https://folkbench.com/services/starlinkaisite-com?utm_source=github&utm_medium=readme&utm_campaign=relay-recommend>
 - 列表页标注为「仅收录」：页面说明仅收录站只录入公开价格，列表上不给出近 24 小时可用率和首字延迟。API 倍率与数据安全以详情页为准。
 - 服务信息：充值门槛：未核实；注册赠送：未核实；支付方式：未核实；国内发票：未核实；退款：未核实
 
-#### 107. 速蹬
+#### 108. 速蹬
 
 - Folkbench 详情页：<https://folkbench.com/services/sudeng-cc?utm_source=github&utm_medium=readme&utm_campaign=relay-recommend>
 - 列表页标注为「仅收录」：页面说明仅收录站只录入公开价格，列表上不给出近 24 小时可用率和首字延迟。API 倍率与数据安全以详情页为准。
 - 服务信息：充值门槛：未核实；注册赠送：未核实；支付方式：未核实；国内发票：未核实；退款：未核实
 
-#### 108. sudocode.us
+#### 109. sudocode.us
 
 - Folkbench 详情页：<https://folkbench.com/services/sudocode-us?utm_source=github&utm_medium=readme&utm_campaign=relay-recommend>
 - 列表页标注为「仅收录」：页面说明仅收录站只录入公开价格，列表上不给出近 24 小时可用率和首字延迟。API 倍率与数据安全以详情页为准。
 - 服务信息：充值门槛：未核实；注册赠送：未核实；支付方式：未核实；国内发票：未核实；退款：未核实
 
-#### 109. SvenX
+#### 110. SvenX
 
 - Folkbench 详情页：<https://folkbench.com/services/svenx-top?utm_source=github&utm_medium=readme&utm_campaign=relay-recommend>
 - 列表页标注为「仅收录」：页面说明仅收录站只录入公开价格，列表上不给出近 24 小时可用率和首字延迟。API 倍率与数据安全以详情页为准。
 - 服务信息：充值门槛：未核实；注册赠送：未核实；支付方式：未核实；国内发票：未核实；退款：未核实
 
-#### 110. syhoho API
+#### 111. syhoho API
 
 - Folkbench 详情页：<https://folkbench.com/services/syhoho-com?utm_source=github&utm_medium=readme&utm_campaign=relay-recommend>
 - 列表页标注为「仅收录」：页面说明仅收录站只录入公开价格，列表上不给出近 24 小时可用率和首字延迟。API 倍率与数据安全以详情页为准。
 - 服务信息：充值门槛：未核实；注册赠送：未核实；支付方式：未核实；国内发票：未核实；退款：未核实
 
-#### 111. Token 88
+#### 112. Token 88
 
 - Folkbench 详情页：<https://folkbench.com/services/t8api-com?utm_source=github&utm_medium=readme&utm_campaign=relay-recommend>
 - 列表页标注为「仅收录」：页面说明仅收录站只录入公开价格，列表上不给出近 24 小时可用率和首字延迟。API 倍率与数据安全以详情页为准。
 - 服务信息：充值门槛：未核实；注册赠送：未核实；支付方式：未核实；国内发票：未核实；退款：未核实
 
-#### 112. tongbatokens
+#### 113. tongbatokens
 
 - Folkbench 详情页：<https://folkbench.com/services/tbtk-asia?utm_source=github&utm_medium=readme&utm_campaign=relay-recommend>
 - 列表页标注为「仅收录」：页面说明仅收录站只录入公开价格，列表上不给出近 24 小时可用率和首字延迟。API 倍率与数据安全以详情页为准。
 - 服务信息：充值门槛：未核实；注册赠送：未核实；支付方式：未核实；国内发票：未核实；退款：未核实
 
-#### 113. TokenForAgent
+#### 114. TokenForAgent
 
 - Folkbench 详情页：<https://folkbench.com/services/tkfora-cn?utm_source=github&utm_medium=readme&utm_campaign=relay-recommend>
 - 列表页标注为「仅收录」：页面说明仅收录站只录入公开价格，列表上不给出近 24 小时可用率和首字延迟。API 倍率与数据安全以详情页为准。
 - 服务信息：充值门槛：未核实；注册赠送：未核实；支付方式：未核实；国内发票：未核实；退款：未核实
 
-#### 114. 词元玩家
+#### 115. 词元玩家
 
 - Folkbench 详情页：<https://folkbench.com/services/tokenplayer-cn?utm_source=github&utm_medium=readme&utm_campaign=relay-recommend>
 - 列表页标注为「仅收录」：页面说明仅收录站只录入公开价格，列表上不给出近 24 小时可用率和首字延迟。API 倍率与数据安全以详情页为准。
 - 服务信息：充值门槛：未核实；注册赠送：未核实；支付方式：未核实；国内发票：未核实；退款：未核实
 
-#### 115. Toknex
+#### 116. Toknex
 
 - Folkbench 详情页：<https://folkbench.com/services/toknex-me?utm_source=github&utm_medium=readme&utm_campaign=relay-recommend>
 - 列表页标注为「仅收录」：页面说明仅收录站只录入公开价格，列表上不给出近 24 小时可用率和首字延迟。API 倍率与数据安全以详情页为准。
 - 服务信息：充值门槛：未核实；注册赠送：未核实；支付方式：未核实；国内发票：未核实；退款：未核实
 
-#### 116. ToolCode
+#### 117. ToolCode
 
 - Folkbench 详情页：<https://folkbench.com/services/toolcode-cc?utm_source=github&utm_medium=readme&utm_campaign=relay-recommend>
 - 列表页标注为「仅收录」：页面说明仅收录站只录入公开价格，列表上不给出近 24 小时可用率和首字延迟。API 倍率与数据安全以详情页为准。
 - 服务信息：充值门槛：未核实；注册赠送：未核实；支付方式：未核实；国内发票：未核实；退款：未核实
 
-#### 117. 天枢云阙中转站
+#### 118. 天枢云阙中转站
 
 - Folkbench 详情页：<https://folkbench.com/services/tsyqapi-top?utm_source=github&utm_medium=readme&utm_campaign=relay-recommend>
 - 列表页标注为「仅收录」：页面说明仅收录站只录入公开价格，列表上不给出近 24 小时可用率和首字延迟。API 倍率与数据安全以详情页为准。
 - 服务信息：充值门槛：未核实；注册赠送：未核实；支付方式：未核实；国内发票：未核实；退款：未核实
 
-#### 118. UUAPI
+#### 119. UUAPI
 
 - Folkbench 详情页：<https://folkbench.com/services/uuapi-net?utm_source=github&utm_medium=readme&utm_campaign=relay-recommend>
 - 列表页标注为「仅收录」：页面说明仅收录站只录入公开价格，列表上不给出近 24 小时可用率和首字延迟。API 倍率与数据安全以详情页为准。
 - 服务信息：充值门槛：未核实；注册赠送：未核实；支付方式：未核实；国内发票：未核实；退款：未核实
 
-#### 119. V3 API
+#### 120. V3 API
 
 - Folkbench 详情页：<https://folkbench.com/services/v3-cm?utm_source=github&utm_medium=readme&utm_campaign=relay-recommend>
 - 列表页标注为「仅收录」：页面说明仅收录站只录入公开价格，列表上不给出近 24 小时可用率和首字延迟。API 倍率与数据安全以详情页为准。
 - 服务信息：充值门槛：未核实；注册赠送：未核实；支付方式：未核实；国内发票：未核实；退款：未核实
 
-#### 120. VelaMost
+#### 121. VelaMost
 
 - Folkbench 详情页：<https://folkbench.com/services/velamost-com?utm_source=github&utm_medium=readme&utm_campaign=relay-recommend>
 - 列表页标注为「仅收录」：页面说明仅收录站只录入公开价格，列表上不给出近 24 小时可用率和首字延迟。API 倍率与数据安全以详情页为准。
 - 服务信息：充值门槛：未核实；注册赠送：未核实；支付方式：未核实；国内发票：未核实；退款：未核实
 
-#### 121. 悟空API
+#### 122. 悟空API
 
 - Folkbench 详情页：<https://folkbench.com/services/wkapi-pro?utm_source=github&utm_medium=readme&utm_campaign=relay-recommend>
 - 列表页标注为「仅收录」：页面说明仅收录站只录入公开价格，列表上不给出近 24 小时可用率和首字延迟。API 倍率与数据安全以详情页为准。
 - 服务信息：充值门槛：未核实；注册赠送：未核实；支付方式：未核实；国内发票：未核实；退款：未核实
 
-#### 122. xcode.best
+#### 123. xcode.best
 
 - Folkbench 详情页：<https://folkbench.com/services/xcode-best?utm_source=github&utm_medium=readme&utm_campaign=relay-recommend>
 - 列表页标注为「仅收录」：页面说明仅收录站只录入公开价格，列表上不给出近 24 小时可用率和首字延迟。API 倍率与数据安全以详情页为准。
 - 服务信息：充值门槛：未核实；注册赠送：未核实；支付方式：未核实；国内发票：未核实；退款：未核实
 
-#### 123. 远桥云 API
+#### 124. 远桥云 API
 
 - Folkbench 详情页：<https://folkbench.com/services/yuanqiaoyun-com?utm_source=github&utm_medium=readme&utm_campaign=relay-recommend>
 - 列表页标注为「仅收录」：页面说明仅收录站只录入公开价格，列表上不给出近 24 小时可用率和首字延迟。API 倍率与数据安全以详情页为准。
 - 服务信息：充值门槛：未核实；注册赠送：未核实；支付方式：未核实；国内发票：未核实；退款：未核实
 
-#### 124. 云梦
+#### 125. 云梦
 
 - Folkbench 详情页：<https://folkbench.com/services/yunmeng-sale?utm_source=github&utm_medium=readme&utm_campaign=relay-recommend>
 - 列表页标注为「仅收录」：页面说明仅收录站只录入公开价格，列表上不给出近 24 小时可用率和首字延迟。API 倍率与数据安全以详情页为准。
 - 服务信息：充值门槛：未核实；注册赠送：未核实；支付方式：未核实；国内发票：未核实；退款：未核实
 
-#### 125. 云雾API
+#### 126. 云雾API
 
 - Folkbench 详情页：<https://folkbench.com/services/yunwu-ai?utm_source=github&utm_medium=readme&utm_campaign=relay-recommend>
 - 列表页标注为「仅收录」：页面说明仅收录站只录入公开价格，列表上不给出近 24 小时可用率和首字延迟。API 倍率与数据安全以详情页为准。
 - 服务信息：充值门槛：未核实；注册赠送：未核实；支付方式：未核实；国内发票：未核实；退款：未核实
 
-#### 126. 云舟AI
+#### 127. 云舟AI
 
 - Folkbench 详情页：<https://folkbench.com/services/yunzhouapi-com?utm_source=github&utm_medium=readme&utm_campaign=relay-recommend>
 - 列表页标注为「仅收录」：页面说明仅收录站只录入公开价格，列表上不给出近 24 小时可用率和首字延迟。API 倍率与数据安全以详情页为准。
@@ -1170,10 +1178,13 @@ Folkbench 中转站列表页把站点分成已入驻和仅收录。已入驻站�
 可以。打开 [实时检测页](https://folkbench.com/evaluations/api-quality?utm_source=github&utm_medium=readme&utm_campaign=relay-recommend)，用自己的 Key 检测；报告仅自己可见，密钥不保留。
 
 **Q：数据安全等级（0 级 / 2 级 / 3 级）怎么看？**
-等级来自 Folkbench [数据安全榜](https://folkbench.com/rankings/data-security?utm_source=github&utm_medium=readme&utm_campaign=relay-recommend)，榜单同时列出每家的「是否存在企业主体、国内支付、境外支付、发票、客服、退款」六项。2026-12-04 抓取时，Modelflare 为 4 级、CheapAI 为 3 级、Zashmodel 为 3 级、智流 FluxLane 为 2 级，这四家企业主体一栏为「是」；当前分站快照其余 58 家为 0 级。数据安全榜共列出 64 家，其中 60 家为 0 级且企业主体一栏为「否」。等级越低，页面上能核对的主体与售后信息越少，充值前建议照这六项向站点逐条确认，尤其是主体和退款。按 [评测方法](https://folkbench.com/methodology?utm_source=github&utm_medium=readme&utm_campaign=relay-recommend)，有效核验的安全等级会计入派生分（每级加 2.5 分）。
+等级来自 Folkbench [数据安全榜](https://folkbench.com/rankings/data-security?utm_source=github&utm_medium=readme&utm_campaign=relay-recommend)，榜单同时列出每家的「是否存在企业主体、国内支付、境外支付、发票、客服、退款」六项。2026-12-05 抓取时，Modelflare 为 4 级、CheapAI 为 3 级、Zashmodel 为 3 级、智流 FluxLane 为 2 级，这四家企业主体一栏为「是」；当前分站快照其余 59 家已入驻站为 0 级。数据安全榜共列出 65 家，其中 61 家为 0 级且企业主体一栏为「否」。等级越低，页面上能核对的主体与售后信息越少，充值前建议照这六项向站点逐条确认，尤其是主体和退款。按 [评测方法](https://folkbench.com/methodology?utm_source=github&utm_medium=readme&utm_campaign=relay-recommend)，有效核验的安全等级会计入派生分（每级加 2.5 分）。
 
 **Q：分模型测评快照和上面的总列表是同一张榜吗？**
 不是。总列表来自 Folkbench 中转站列表页，按该页当时的名单和顺序整表同步。分模型测评快照来自 Claude / GPT Codex 测评页，按源数据未过滤的前 5 条写入，对应的是某个模型、某个分组在标注采样时段里的记录。同一站点可能在总列表很靠前，但没有进入某个模型的前 5；也可能出现在某个模型的摘录里，但总列表位次靠后。两边都遵循 Folkbench 站点规则，包含合作等级和运营加权。完整名单与最新数据以各源页面为准。
+
+**Q：这个仓库和 Folkbench 主仓库里的每日公开快照有什么区别？**
+这是两份不同的公开材料。本仓库按 Folkbench 中转站列表页同步选站指南和分站资料卡，并按周摘录测评页上的分模型快照。GitHub 主仓库 [Folkbench/folkbench](https://github.com/Folkbench/folkbench) 是网站与 Folkbench Switch 的代码仓库，里面会每日提交一份公开快照。两边的名单、顺序和数字都以 folkbench.com 当时的页面为准，排序都遵循 Folkbench 站点规则，包含合作等级和运营加权。浏览官网无需注册，最新数据请直接看 [中转站列表页](https://folkbench.com/stations?utm_source=github&utm_medium=readme&utm_campaign=relay-recommend) 和各模型测评页。
 
 ## 八、中转站申请收录 / 踩坑报告
 
@@ -1220,6 +1231,7 @@ Ordering on Folkbench and in this repo follows Folkbench site rules, including p
 
 ## 更新日志
 
+- **2026-12-05 10:45**：按 Folkbench 中转站列表页刷新分站数据快照（126→127 家，已入驻 62→63，仅收录仍为 64 家；新增灵渠AI网关，覆盖模型 26，近 24h 可用率 84.6%、首字延迟 1.39 s，倍率 0.20×，数据安全 0 级，进入第 25）。aicode 99.0%→100.0%，首字延迟 5.88 s→3.56 s，从第 12 升到第 5；FuelApi 首字延迟 4.36 s→2.21 s，从第 7 升到第 6；Grooroute 97.9%→100.0%，从第 15 升到第 7；Tokex 96.4%→100.0%，倍率 0.28×→—，从第 20 升到第 9；ZNB.ai 97.9%→100.0%，覆盖模型 27→28，从第 17 升到第 10；Sidrune AI 97.9%→99.6%，从第 18 升到第 11；WoofAPI 97.9%→98.9%，覆盖模型 34→38，从第 16 升到第 12；API 快连 首字延迟 2.40 s→1.99 s，从第 14 升到第 13；Apiporter 93.8%→97.9%，从第 22 升到第 15；Helstare 81.3%→97.9%，从第 24 升到第 17；A6api 79.2%→95.8%，从第 25 升到第 18。破晓 99.3%→98.3%，从第 11 降到第 14；Fantasy 100.0%→97.9%，覆盖模型 5→8，从第 6 降到第 16；CheapRouter 99.0%→95.2%，从第 13 降到第 19；MiloRouter 97.2%→93.8%，从第 19 降到第 20；sky小站 100.0%→93.8%，从第 9 降到第 21；序点算力 100.0%→93.8%，从第 10 降到第 22；无限星河AI（Infistar）95.7%→89.6%，从第 21 降到第 24；Cloudbridge 100.0%→39.6%，从第 5 降到第 26；飞梁API 20.8%→0.0%，从第 26 降到第 28。哈吉米 API 可用率仍为 100.0%，仍第 8，首字延迟 6.65 s→5.53 s；IKunCode 91.7%→93.6%，仍第 23，首字延迟 20.34 s→11.35 s；open7x 0.0%→4.2%，出现 1.38 s 首字延迟，仍第 27。Modelflare 可用率 97.9%→98.1%，覆盖模型 43→44，仍第 1；CheapAI 95.5%→95.8%，倍率 0.051×→0.066×，覆盖模型 49→50，仍第 2；Zashmodel 89.0%→79.9%，仍第 3；智流 FluxLane 97.0%→96.7%，覆盖模型 46→47，仍第 4。按模型的 Claude / GPT Codex 测评快照仍使用 2026-12-04 的周更新，本次未改。新增 FAQ「这个仓库和 Folkbench 主仓库里的每日公开快照有什么区别」。FAQ 数据安全等级按数据安全榜 2026-12-05 更新（榜单 64→65 家，0 级且企业主体为「否」60→61 家；Modelflare 4 级、CheapAI 3 级、Zashmodel 3 级、智流 FluxLane 2 级，企业主体仍为「是」）。内容仓库 issue #8–#11（QCode.cc、楠科 Nanke API、huanvel、TryAllAPI）仍未出现在 Folkbench 列表中。
 - **2026-12-04 10:51**：按 Folkbench 中转站列表页刷新分站数据快照（121→126 家，已入驻 57→62，仅收录仍为 64 家；新增 Fantasy，覆盖模型 5，近 24h 可用率 100.0%、首字延迟 4.51 s，倍率 0.28×，数据安全 0 级，进入第 6；新增 MiloRouter，覆盖模型 19，可用率 97.2%、首字延迟 21.06 s，倍率 0.050×，数据安全 0 级，进入第 19；新增传奇AI工厂，覆盖模型 25，倍率 0.037×，数据安全 0 级；新增 Get-E API，覆盖模型 4，倍率 0.067×，数据安全 0 级；新增无限API，覆盖模型 53，倍率 0.79×，数据安全 0 级；后三家均暂无近 24h 成功请求记录）。Cloudbridge 95.5%→100.0%，从第 16 升到第 5；哈吉米 API 95.3%→100.0%，从第 18 升到第 8；sky小站 97.7%→100.0%，倍率 0.063×→0.010×，从第 11 升到第 9；序点算力 95.5%→100.0%，从第 17 升到第 10；破晓 91.7%→99.3%，从第 20 升到第 11；aicode 84.1%→99.0%，首字延迟 11.26 s→5.88 s，从第 22 升到第 12；Helstare 30.2%→81.3%，从第 23 到第 24。A6api 100.0%→79.2%，从第 5 降到第 25；CheapRouter 100.0%→99.0%，从第 6 降到第 13；Tokex 100.0%→96.4%，覆盖模型 4→9，从第 8 降到第 20；ZNB.ai 100.0%→97.9%，从第 9 降到第 17；无限星河AI（Infistar）97.7%→95.7%，从第 10 降到第 21；open7x 20.0%→0.0%，暂无首字延迟，从第 24 降到第 27。Modelflare 可用率仍为 97.9%，倍率 0.31×→0.25×，仍第 1；CheapAI 96.5%→95.5%，仍第 2；Zashmodel 92.2%→89.0%，首字延迟 7.05 s→12.30 s，仍第 3；智流 FluxLane 99.5%→97.0%，覆盖模型 48→46，仍第 4。按模型的 Claude / GPT Codex 测评快照按 2026-12-04 发布数据更新（Claude Opus 5.5、Opus 5、Sonnet 5.5；GPT-6.2 Sol、GPT-6.2 Astra、GPT-6.1 Terra；按源数据未过滤前 5 条写入；GPT-6.1 Terra 中 ModelPod 进入源顺序第 5）。新增 FAQ「分模型测评快照和上面的总列表是同一张榜吗」。FAQ 数据安全等级按数据安全榜 2026-12-04 更新（榜单 64 家，0 级且企业主体为「否」60 家）。内容仓库 issue #8–#11（QCode.cc、楠科 Nanke API、huanvel、TryAllAPI）仍未出现在 Folkbench 列表中。
 - **2026-12-03 10:43**：按 Folkbench 中转站列表页刷新分站数据快照（仍为 121 家，无新增或下线；已入驻 57、仅收录 64，家数未变）。A6api 95.7%→100.0%，覆盖模型 71→72，倍率 0.098×→0.087×，从第 17 升到第 5；CheapRouter 99.0%→100.0%，从第 11 升到第 6；ZNB.ai 97.9%→100.0%，覆盖模型 28→29，从第 14 升到第 9；sky小站 95.7%→97.7%，从第 19 升到第 11；API 快连 93.6%→97.7%，从第 20 升到第 12；Grooroute 78.3%→97.7%，覆盖模型 17→18，从第 22 升到第 13；序点算力 40.4%→95.5%，从第 24 升到第 17；哈吉米 API 76.6%→95.3%，首字延迟 14.91 s→7.11 s，倍率 0.082×→0.10×，从第 23 升到第 18；CheapAI 91.8%→96.5%，首字延迟 10.77 s→7.76 s，从第 3 升到第 2；Helstare 4.3%→30.2%，从第 25 升到第 23。open7x 97.9%→20.0%，从第 12 降到第 24；飞梁API 95.7%→11.6%，覆盖模型 32→36，倍率 0.085×→0.074×，从第 18 降到第 25；aicode 97.8%→84.1%，从第 15 降到第 22；破晓 99.0%→91.7%，首字延迟 3.57 s→11.39 s，从第 10 降到第 20；Apiporter 100.0%→95.5%，覆盖模型 8→10，从第 5 降到第 15；Cloudbridge 100.0%→95.5%，从第 6 降到第 16；Zashmodel 97.9%→92.2%，首字延迟 3.72 s→7.05 s，从第 2 降到第 3；Sidrune AI 96.7%→92.6%，从第 16 降到第 19；无限星河AI（Infistar）100.0%→97.7%，从第 8 降到第 10。FuelApi 可用率仍为 100.0%、仍第 7，首字延迟 11.60 s→4.71 s，倍率 0.089×→0.13×；Tokex 可用率仍为 100.0%，首字延迟 2.15 s→2.70 s，从第 9 到第 8；IKunCode 85.1%→90.9%，首字延迟 5.46 s→16.77 s，仍第 21；智流 FluxLane 98.3%→99.5%，倍率 0.13×→0.12×，仍第 4；Modelflare 98.1%→97.9%，仍第 1；WoofAPI 97.9%→96.5%，倍率 0.098×→0.067×，从第 13 到第 14。按模型的 Claude / GPT Codex 测评快照按 2026-12-03 发布数据更新（Claude Opus 5.5、Opus 5、Sonnet 5.5；GPT-6.2 Sol、GPT-6.2 Astra、GPT-6.1 Terra；按源数据未过滤前 5 条写入）。「自测方法」链接表加入 Folkbench 2026-12-01 新文《为什么 Benchmark 的结果正在失真》中英文链接。FAQ 数据安全等级数字未变（榜单仍为 59 家，0 级 55 家）。
 
